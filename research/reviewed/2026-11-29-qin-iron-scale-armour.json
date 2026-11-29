@@ -1,0 +1,39 @@
+{
+  "subject": "history",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-11-29",
+    "sourceRead": "https://www.cambridge.org/core/journals/antiquity/article/iron-scale-armour-from-the-mausoleum-of-chinas-first-emperor-and-its-wider-context/FEB1E75A295B0E9594F74367A462EDE7",
+    "decision": "include",
+    "reason": "Read the primary article's archaeological context, surface analysis, metallography, comparative discussion and conclusions. The corselet reconstruction, pigment identification and proposed metal-production pathway have different evidentiary strengths. Retains corrosion, small analytical sample, unknown owner and uncertain military representativeness; does not attribute the armour to the emperor or assert an established earliest date."
+  },
+  "item": {
+    "id": "qin-iron-scale-armour-2026",
+    "title": "Iron scale armour from the mausoleum of China’s First Emperor and its wider context",
+    "headline": "Corroded armour reveals another side of Qin metalworking",
+    "authors": "Michael Charlton, Wenbin Shao, Andrew Bevan, Gang Li, Wenxiao Jiang, Weisha Du, Kai Feng, Yin Xia, Ying Yang, Xiuzhen Li and Weifeng Wang",
+    "venue": "Antiquity",
+    "year": 2026,
+    "date": "2026-11-26",
+    "url": "https://doi.org/10.15184/aqy.2026.10478",
+    "doi": "10.15184/aqy.2026.10478",
+    "topic": "qin-metallurgy",
+    "chapter": "east-asia-qin-han",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "The Terracotta Army's bronze weapons are only part of the story. Corroded iron scales from tomb M1 in the First Emperor's mausoleum complex probably belonged to one body-armour garment. Microscopy indicates thin, forged mild-steel plates, while surface chemistry suggests red pigment and possible lacquer. The find shows Qin craft capabilities, but neither identifies the wearer nor establishes what ordinary soldiers wore.",
+    "evidence": {
+      "question": "What can surviving armour scales reveal about Qin materials, manufacturing and military equipment?",
+      "method": "The team studied 81 loose scales, using radiography to clarify perforations, micro-X-ray fluorescence on nine scales to map surface elements, and optical and electron microscopy on five sectioned scales to examine metal structure and inclusions. They compared the finds with armour representations, other excavated objects and historical texts.",
+      "limitations": "Heavy corrosion and fragmentation complicate reconstruction. Only five scales underwent metallography. A cast-iron origin followed by carbon removal is plausible, but direct-process iron remains possible. This is an elite funerary context with an unidentified occupant."
+    },
+    "explainer": {
+      "finding": "The fragments most likely represent a single corselet assembled from overlapping scales. Surviving metal structures indicate forged mild steel. Mercury and sulphur on the surfaces are consistent with cinnabar pigment; the proposed black lacquer coating is less certain.",
+      "method": "X-rays made holes visible through damaged surfaces, elemental maps traced possible coatings, and microscopic sections exposed surviving grains and slag inclusions. Each method answers a different question: how the plates joined, how they were decorated, and how the metal was worked.",
+      "meaning": "Think of reconstructing a garment from damaged buttons and scraps. Repeated shapes and attachment holes help recover its design, while the material preserves clues to manufacture. Here, those clues show why a spectacular burial display cannot automatically be treated as a catalogue of everyday army equipment.",
+      "limits": "The number of scales and original garment are reconstructed, not preserved intact. The evidence cannot decide whether this armour was exceptional elite equipment or representative of wider Qin warfare. The tomb occupant remains unknown, and the precise iron-production route is unresolved.",
+      "source": "https://www.cambridge.org/core/journals/antiquity/article/iron-scale-armour-from-the-mausoleum-of-chinas-first-emperor-and-its-wider-context/FEB1E75A295B0E9594F74367A462EDE7",
+      "background": "#/history/east-asia-qin-han"
+    }
+  }
+}

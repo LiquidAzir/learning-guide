@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15",
+  "updated": "2026-11-29",
   "note": "Curated primary sources checked on 2026-09-07. Publication dates retain their available precision. Source checks do not establish independent replication. See RESEARCH_POLICY.md for selection rules.",
   "items": [
     {
@@ -378,6 +378,44 @@
         "reason": "Read primary underlayer design, integrated and microdomain device results, domain-size comparison, stated limitations, fabrication and gas-measurement methods. Teaches how charge routing changes device function. Keeps half-cell measurements distinct from unassisted whole-device efficiency, and preserves short duration, declining output, precious-metal catalysts and unproven industrial scale."
       },
       "added": "2026-11-15"
+    },
+    {
+      "id": "contoured-solid-state-battery-interface-2026",
+      "title": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries",
+      "headline": "A textured battery interface helps lithium keep contact during discharge",
+      "authors": "Shengming Zhang, Bingkun Hu, Dominic L. R. Melvin, Dominic Spencer-Jolly, Xiangwen Gao, Longlong Wang, Lechen Yang, Charles W. Monroe and Peter G. Bruce",
+      "venue": "Nature Energy",
+      "year": 2026,
+      "date": "2026-11-23",
+      "url": "https://doi.org/10.1038/s41560-026-02172-w",
+      "doi": "10.1038/s41560-026-02172-w",
+      "topic": "solid-state-batteries",
+      "chapter": "power",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "A solid-state battery can lose contact internally as lithium leaves its metal electrode during discharge. Researchers patterned the boundary with a ceramic electrolyte into smooth, repeating bumps and troughs. In small laboratory cells, this raised the measured onset current for contact-loss-related voltage changes from 0.2 to 2 mA/cm² at 30°C and 2 MPa pressure. It improves a discharge bottleneck; it does not establish a tenfold improvement in battery capacity or charging speed.",
+      "evidence": {
+        "question": "Can shaping the lithium/solid-electrolyte boundary reduce void formation and sustain higher discharge currents?",
+        "method": "The team compared flat and templated Li/Li6PS5Cl interfaces in three-electrode cells, combining electrochemical measurements, X-ray tomography and modelling of current, pressure and lithium transport. They also tested small full cells and a discharge-current profile derived from vehicle driving data. A 2 mV rise in polarization defined the operational onset of voiding.",
+        "limitations": "The experiments used small cells and controlled stack pressures and temperatures. Higher driving-profile currents were tested at 60°C and 2 MPa, with regenerative charging removed from that profile and slow lithium plating between discharge sequences. Scale-up, manufacturing cost and charging-related dendrites remain unresolved."
+      },
+      "explainer": {
+        "finding": "The selected smooth contour raised the current at the measured onset of voiding tenfold under the stated 30°C, 2 MPa conditions. It also sustained higher pulsed discharge currents. Pulsing did not eliminate all voids; the evidence supports limiting their accumulation and associated voltage losses.",
+        "method": "Flat and shaped interfaces were tested under matching conditions. Separate voltage measurements isolated the working electrode's behaviour, while tomography examined structure. Modelling explored how added area, local pressure and lithium supply could jointly explain the improvement.",
+        "meaning": "Imagine two solid surfaces that must stay touching while material is removed from one of them. Gaps concentrate the current into the remaining contact points. The shaped boundary helps preserve contact by changing both the local current and how lithium moves toward the interface. This is a lesson in geometry as well as chemistry.",
+        "limits": "These are laboratory demonstrations, not a road-tested vehicle battery. Successful discharge does not imply fast charging: the study deliberately used much lower charging currents. Larger cells with thin electrolytes, long-term durability and scalable fabrication still need work; contouring also carries a volume cost.",
+        "source": "https://www.nature.com/articles/s41560-026-02172-w",
+        "background": "#/engineering/power"
+      },
+      "verified": "2026-11-29",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-11-29",
+        "sourceRead": "https://www.nature.com/articles/s41560-026-02172-w",
+        "decision": "include",
+        "reason": "Read the primary article's geometry comparisons, constant and pulsed discharge results, drive-profile assessment, energy-density discussion and cell fabrication/measurement methods. Preserves the voltage-based void-onset criterion, pressure and temperature, slow charging and discharge-only drive protocol. Distinguishes small experimental cells and model estimates from a deployed battery or demonstrated fast-charging solution."
+      },
+      "added": "2026-11-29"
     }
   ]
 }
