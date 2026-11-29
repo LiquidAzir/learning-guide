@@ -1,0 +1,39 @@
+{
+  "subject": "politics",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-11-29",
+    "sourceRead": "https://www.cambridge.org/core/journals/american-political-science-review/article/do-politicians-errors-in-understanding-public-opinion-persist-when-they-encounter-individual-constituents/09EAE76F00CCA016168830238B95C4D7",
+    "decision": "include",
+    "reason": "Read primary research design, all three bias analyses, discussion, limitations and methodological footnotes. This is institutional research on representation rather than campaign coverage. Distinguishes hypothetical profiles and model-based benchmarks from real constituent encounters, retains the education exception and separates policy projection from conditional ideological projection."
+  },
+  "item": {
+    "id": "constituent-profile-perception-2026",
+    "title": "Do Politicians’ Errors in Understanding Public Opinion Persist When They Encounter Individual Constituents?",
+    "headline": "How officials are asked about residents changes the errors researchers find",
+    "authors": "Jack Lucas, Lior Sheffer and Noam Titelman",
+    "venue": "American Political Science Review",
+    "year": 2026,
+    "date": "2026-11-27",
+    "url": "https://doi.org/10.1017/S0003055426102238",
+    "doi": "10.1017/S0003055426102238",
+    "topic": "representation",
+    "chapter": "evidence",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "Do officials picture a whole constituency differently from a single resident? In a Canadian municipal survey, judgments about hypothetical resident profiles showed no consistent conservative tilt and little general advantage in judging privileged groups. Officials still tended to assume residents shared their own policy views. The comparison used modeled public-survey attitudes, not conversations with actual residents, and does not show that personal contact improves government decisions.",
+    "evidence": {
+      "question": "Do familiar errors in officials’ estimates of public opinion persist when they judge individual resident profiles?",
+      "method": "In a 2025 survey, 1,411 Canadian municipal politicians made 4,179 judgments about randomly generated profiles, estimating ideology and one of seven local-policy attitudes. Multilevel models fitted to a parallel quota-based online survey of 6,333 Canadians supplied profile-specific benchmarks. Analyses tested directional error, accuracy across profile characteristics, and projection after accounting for modeled resident views.",
+      "limitations": "The benchmarks are model estimates rather than known beliefs of particular people. Profiles are hypothetical, the broader politician survey had a 22% response rate, and the study concerns Canadian local government. It measures perceptions, not actual conversations, decisions or policy outcomes; absence of a consistent group-level bias does not mean every judgment was accurate."
+    },
+    "explainer": {
+      "finding": "Officials overestimated conservatism when estimating overall municipal ideology, but did not show a consistent conservative bias for individual profiles. There was little systematic accuracy advantage for privileged profiles, although policy judgments were more accurate for more educated profiles. Projection of officials’ own policy views persisted across profiles; ideological projection was more conditional, particularly when party affiliation matched.",
+      "method": "Profile attributes such as age, housing and education varied randomly. Researchers compared officials’ guesses with predictions from the public survey, allowing for municipal context and repeated answers by the same official. To assess projection, they tested whether officials’ own views still predicted their guesses after adjusting for the modeled views of the profile.",
+      "meaning": "Imagine asking a councillor what residents generally think about housing density, then asking about a resident with a specified age, housing situation and education. Those questions draw on different judgments. A useful representation study needs to distinguish knowing an individual’s likely views, judging how typical that person is, and estimating the whole community’s preferences.",
+      "limits": "This was not an experiment that randomly assigned real face-to-face meetings. It cannot establish that contact removes bias or improves responsiveness. Model uncertainty, participation in the surveys and differences between Canadian municipalities and other political settings limit generalization. Correctly judging a few people would still not make those people representative of everyone.",
+      "source": "https://www.cambridge.org/core/journals/american-political-science-review/article/do-politicians-errors-in-understanding-public-opinion-persist-when-they-encounter-individual-constituents/09EAE76F00CCA016168830238B95C4D7",
+      "background": "#/politics/evidence"
+    }
+  }
+}
