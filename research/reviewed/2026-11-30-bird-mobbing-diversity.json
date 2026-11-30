@@ -1,0 +1,39 @@
+{
+  "subject": "biology",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-11-30",
+    "sourceRead": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003805",
+    "decision": "include",
+    "reason": "Read primary introduction, results, discussion and complete methods. Separates observational predator-model surveys from manipulated playback diversity; preserves the exclusion of eight-species playback from heterospecific-only analysis and distinguishes signaling responses from survival. The acoustic-complementarity interpretation is supported by constant-call-rate comparisons, not a direct measurement of information content or fitness."
+  },
+  "item": {
+    "id": "bird-diversity-mobbing-information-2026",
+    "title": "Species diversity increases information flow about predation in bird communities",
+    "headline": "More kinds of bird calls recruit a stronger mobbing response",
+    "authors": "Agnishikhe Kumar, Jiahao Wu, Ping Ding, Jakob Bro-Jørgensen, Mylène Dutour, Ari E. Martínez, Xingfeng Si, Qiang Zhang and Eben Goodale",
+    "venue": "PLOS Biology",
+    "year": 2026,
+    "date": "2026-11-24",
+    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003805",
+    "doi": "10.1371/journal.pbio.3003805",
+    "topic": "animal-communication",
+    "chapter": "ecology",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "Birds listen to other species when responding to danger. Mobbing calls help recruit a group to approach and harass a predator. At seven sites on a Chinese reservoir island, playbacks containing more species’ mobbing calls recruited stronger responses from birds whose own species were absent from the recording. This pattern remained when total call rate was held constant, suggesting that diversity matters beyond sheer calling activity. The experiment measured participation and vocal responses, not whether birds escaped predators or survived longer.",
+    "evidence": {
+      "question": "Does the diversity of calling species affect how other birds join a mobbing response?",
+      "method": "Researchers combined predator-model surveys across ten Chinese reserves with 406 bird-call playback trials and seven cricket controls at Thousand Island Lake. Recordings contained one, two, four or eight species, with total call rate either fixed or allowed to rise with species richness. Mixed models compared participation and acoustic responses; analyses restricted to species absent from the playback used only the one-, two- and four-species treatments.",
+      "limitations": "The playback experiment used eight common mobbing species at seven sites on one island. The broader surveys were correlational. Calling and approaching are behavioral measures of response, not direct measurements of information content, predator deterrence or survival; some measures could not be scored blind."
+    },
+    "explainer": {
+      "finding": "More species in the playback increased responses by other species, including the number of participants and calls. Effects under constant call rate support a contribution from differences among species’ calls; allowing call rate to rise strengthened some effects. Tests found little consistent evidence that one particular species alone explained the pattern.",
+      "method": "Compare a recording with one species to a mixed-species recording containing the same total number of calls. That comparison tests whether diversity adds something beyond call quantity. A second set let total calling increase with diversity. Responses from species already in each recording were excluded in the analysis focused on cross-species communication.",
+      "meaning": "A bird can learn about danger without spotting the predator itself. Different calls may reach different listeners, much as several distinct warning signals can attract attention across a group. The result suggests that losing species could remove useful communication links as well as individuals; that wider conservation consequence remains an inference.",
+      "limits": "The eight-species treatment was excluded from the cross-species-only analysis because few common responding species remained outside the recording. A stronger mobbing response does not prove better survival, and the experiment does not establish that the same pattern holds in every habitat or animal community.",
+      "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003805",
+      "background": "#/biology/ecology"
+    }
+  }
+}
