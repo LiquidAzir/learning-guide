@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-01",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1049,6 +1049,44 @@
         "reason": "Read the primary PDF's main theorem and assumptions, proof strategy using relative entropy and miniflags, general theorem and deduction in section 6.3, and upper-bound comparison in Appendix A. Resolves the missing formulas that prevented review on November 24. Explains a quantitative asymptotic theorem without claiming empirical validation, monotone finite-step growth or unrestricted robustness to noise."
       },
       "added": "2026-11-25"
+    },
+    {
+      "id": "minimal-surfaces-all-boundary-topologies-2026",
+      "title": "Embedded minimal surfaces in S³ and B³ via equivariant eigenvalue optimization",
+      "headline": "A geometry proof finds minimal surfaces for every orientable boundary topology",
+      "authors": "Mikhail Karpukhin, Robert Kusner, Peter McGrath and Daniel Stern",
+      "venue": "Inventiones mathematicae",
+      "year": 2026,
+      "date": "2026-11-30",
+      "url": "https://link.springer.com/article/10.1007/s00222-026-01458-w",
+      "doi": "10.1007/s00222-026-01458-w",
+      "topic": "minimal-surfaces",
+      "chapter": "geometry",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "Can a surface inside a ball have any chosen number of handles and boundary loops while satisfying the equations of a minimal surface? This paper proves that every compact orientable surface type with nonempty boundary has such an embedding in the unit ball, with area below 2π. Its edge lies on the sphere and meets it at right angles. This is an existence theorem, not a claim that every shape is a stable soap film.",
+      "evidence": {
+        "question": "Can every compact orientable surface with boundary be embedded as a free boundary minimal surface in the three-dimensional unit ball?",
+        "method": "The proof optimizes a boundary spectral quantity—the first nonzero Steklov eigenvalue multiplied by boundary length—among metrics with selected reflection symmetries. Existence arguments prevent maximizing sequences from degenerating; eigenfunctions then provide coordinates, with dimension and area bounds yielding an embedding in three dimensions.",
+        "limitations": "The theorem establishes existence for topological types, not a surface for any prescribed boundary curves or all prescribed symmetry groups. Minimal surfaces are stationary for area under the allowed variations; this does not assert stability or absolute least area. Finer geometry and broader symmetry cases remain open."
+      },
+      "explainer": {
+        "finding": "For any nonnegative number of handles and positive number of boundary components, the authors establish an embedded example in the unit ball with area below 2π. Embedded means the surface has no self-intersections. Orientability excludes types such as a Möbius strip.",
+        "method": "Instead of guessing a surface equation directly, the authors use a spectral problem on the surface. Reflection symmetries constrain the construction; bounds on the eigenfunctions keep the resulting surface in three dimensions, while the existence argument rules out limiting shapes that lose the desired topology.",
+        "meaning": "A disk has one boundary loop and no handle; a punctured torus has one handle and one boundary loop. The theorem says both simple and arbitrarily complicated orientable topologies can satisfy this particular geometric balance. The boundary is free to move along the surrounding sphere, unlike a soap film held to a prescribed wire frame.",
+        "limits": "An existence proof does not supply a simple explicit formula for every example or prove that a laboratory film will hold the shape. The area bound uses a unit-radius ball. The paper also notes that its list of realizable prescribed symmetry actions is not exhaustive.",
+        "source": "https://link.springer.com/article/10.1007/s00222-026-01458-w",
+        "background": "#/mathematics/geometry"
+      },
+      "verified": "2026-12-01",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-01",
+        "sourceRead": "https://link.springer.com/article/10.1007/s00222-026-01458-w",
+        "decision": "include",
+        "reason": "Read the primary introduction and Theorems 1.2 and 1.15, the basic-reflection-surface method and bounds in Section 1.5, discussion of remaining geometric questions, and Theorem 9.15 with the opening induction and degeneration argument. Summarizes the reported existence theorem and proof strategy without claiming independent verification of every technical lemma. Distinguishes minimality from stability and topological realization from arbitrary boundary or symmetry prescription."
+      },
+      "added": "2026-12-01"
     }
   ]
 }
