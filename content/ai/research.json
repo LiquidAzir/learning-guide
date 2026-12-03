@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-03",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1227,6 +1227,44 @@
         "reason": "Read the published primary paper's assumptions, algorithm, experimental setup, OfficeWorld and WaterWorld results, computational overhead and discussion of failure modes. Teaches explicit task memory and uncertainty without implying real-world deployment or universal superiority."
       },
       "added": "2026-11-22"
+    },
+    {
+      "id": "semi-strong-game-solving-2026",
+      "title": "Semi-Strongly Solved: a New Definition Leading Computer to Perfect Gameplay",
+      "headline": "Solving a game can mean knowing how to exploit every opponent mistake",
+      "authors": "Hiroki Takizawa",
+      "venue": "Journal of Artificial Intelligence Research",
+      "year": 2026,
+      "date": "2026-11-29",
+      "url": "https://jair.org/index.php/jair/article/view/22432",
+      "doi": "10.1613/jair.1.22432",
+      "topic": "game-solving",
+      "chapter": "reinforcement",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "A strategy can guarantee a draw yet miss a win after an opponent blunders. Semi-strong solving fills that gap for play following a fixed optimal policy, without covering every legal starting position. The study constructs a solution for 6×6 Othello; its smaller stored database does not establish a runtime speedup.",
+      "evidence": {
+        "question": "Can exact responses to arbitrary opponent moves be certified without solving every reachable position?",
+        "method": "Reopening alpha–beta search, a correctness argument, an Othello implementation, and a Connect Four comparison using an existing exact-value oracle.",
+        "limitations": "Coverage depends on the chosen policy and tie-breaking. End-to-end timing was unavailable; auxiliary move-selection work and oracle construction were excluded from the position-count comparisons."
+      },
+      "explainer": {
+        "finding": "Othello retained roughly 97 million certified position records, while its primary certification search expanded about 43 billion positions.",
+        "method": "The search preserves every required opponent continuation and certifies the selected best response, pruning other branches where bounds suffice.",
+        "meaning": "A draw-guaranteeing player might ignore a newly available win. This stronger guarantee requires taking it within the supported play.",
+        "limits": "This is 6×6 Othello, not the standard 8×8 board. Arbitrary starting positions and different tied move choices need additional coverage.",
+        "source": "https://arxiv.org/html/2411.01029v3",
+        "background": "#/ai/reinforcement"
+      },
+      "verified": "2026-12-03",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-03",
+        "sourceRead": "https://arxiv.org/html/2411.01029v3",
+        "decision": "include",
+        "reason": "Read the peer-review-revised author manuscript v3, including definitions, reopening algorithm and correctness argument, experimental design, position counts and discussion limits. Checked the publisher publication date and matching abstract. Distinguishes a playable solution from its larger proof data and position counts from runtime; no independent rerun of the released computation."
+      },
+      "added": "2026-12-03"
     }
   ]
 }
