@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "note": "Curated primary sources checked on 2026-09-07. Publication dates retain their available precision. Source checks do not establish independent replication. See RESEARCH_POLICY.md for selection rules.",
   "items": [
     {
@@ -379,6 +379,44 @@
         "reason": "Read primary task design, behavioural and fMRI results, network-lesion predictions, ultrasound intervention, discussion, participant selection, blinding, stimulation and statistical methods. Explains inference from a learned relational structure while distinguishing neural correlations, model predictions and intervention evidence. Preserves the null overall-accuracy result, small selected sample, lack of preregistration and possible connected-network effects."
       },
       "added": "2026-11-20"
+    },
+    {
+      "id": "mouse-slow-breathing-recovery-2026",
+      "title": "Hippocampal reactivation of aversive experience promotes a slow-breathing recovery state",
+      "headline": "A motionless mouse may be recovering from stress, not freezing in fear",
+      "authors": "Baptiste Mahéo, Sophie Bagur, Chloé Hayhurst, Dmitri Bryzgalov, Mathilde Chouvaeff, Ella Callas, Carole Schmidt, Thierry Gallopin and Karim Benchenane",
+      "venue": "Nature Neuroscience",
+      "year": 2026,
+      "date": "2026-11-27",
+      "url": "https://www.nature.com/articles/s41593-026-02519-2",
+      "doi": "10.1038/s41593-026-02519-2",
+      "topic": "stress-recovery",
+      "chapter": "emotion-decisions",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "In male mice, stillness in a safe part of a maze came with slower breathing and different physiology from defensive freezing. Disrupting brief hippocampal activity bursts reduced this recovery-associated state and raised later stress scores. The result challenges treating all immobility as fear; it does not establish a human breathing treatment.",
+      "evidence": {
+        "question": "Do similar-looking episodes of immobility represent different physiological responses to threat and safety?",
+        "method": "Researchers paired one maze arm with shocks, recorded breathing, heart and hippocampal activity, and compared ripple-triggered electrical stimulation with delayed stimulation. Post-task stress combined sleep, heart rate and wall-hugging behavior; the disruption comparison included ten mice per group, with usable breathing data from eight per group.",
+        "limitations": "Only male mice were studied. The intervention may disturb broader hippocampal activity, not just memory replay. Sample sizes were not predetermined statistically, and most comparisons lacked multiple-testing adjustment."
+      },
+      "explainer": {
+        "finding": "Disruption raised breathing frequency during safe-zone immobility and increased the composite stress score, without a detected change in shock exposure or later avoidance.",
+        "method": "A delayed-stimulation group helped separate the timing of hippocampal disruption from nonspecific stimulation effects.",
+        "meaning": "Two mice can look equally still while their bodies are doing different things. Measuring respiration helps distinguish defensive freezing from a recovery-associated state.",
+        "limits": "The experiment did not isolate breathing itself as the cause of recovery. Safety learning, autonomic regulation and other hippocampal processes remain possible explanations; subjective experience was not measured.",
+        "source": "https://www.nature.com/articles/s41593-026-02519-2",
+        "background": "#/psychology/emotion-decisions"
+      },
+      "verified": "2026-12-04",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-04",
+        "sourceRead": "https://www.nature.com/articles/s41593-026-02519-2",
+        "decision": "include",
+        "reason": "Followed the December research briefing to the original November study. Read the U-maze protocol, stress-score construction, ripple-disruption results and delayed-stimulation controls, animal and stimulation methods, statistics and discussion of alternative mechanisms. Distinguishes measured mouse physiology from subjective experience or human treatment advice; no independent replication claimed."
+      },
+      "added": "2026-12-04"
     }
   ]
 }

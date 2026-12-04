@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "note": "Curated primary sources checked on 2026-09-07. Publication dates retain their available precision. Source checks do not establish independent replication. See RESEARCH_POLICY.md for selection rules.",
   "items": [
     {
@@ -523,6 +523,44 @@
         "reason": "Read primary research design, all three bias analyses, discussion, limitations and methodological footnotes. This is institutional research on representation rather than campaign coverage. Distinguishes hypothetical profiles and model-based benchmarks from real constituent encounters, retains the education exception and separates policy projection from conditional ideological projection."
       },
       "added": "2026-11-29"
+    },
+    {
+      "id": "coalition-entry-electoral-losses-2026",
+      "title": "From Ballot Box to Cabinet Table: Electoral Trajectories and Government Participation in Multiparty Democracies",
+      "headline": "Coalition membership depends on more than the number of seats",
+      "authors": "Lanny W. Martin and Georg Vanberg",
+      "venue": "American Political Science Review",
+      "year": 2026,
+      "date": "2026-12-01",
+      "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/from-ballot-box-to-cabinet-table-electoral-trajectories-and-government-participation-in-multiparty-democracies/2A2BE208A7D3AB3AD9750C9139C480AE",
+      "doi": "10.1017/S0003055426102056",
+      "topic": "coalition-formation",
+      "chapter": "parties",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "Across 526 coalition-bargaining episodes in 17 European democracies, incumbent parties losing votes were less likely to return to government immediately after elections than their modeled bargaining position predicted. Vote gains showed no clear corresponding bonus. These are conditional associations, not proof of what negotiators thought.",
+      "evidence": {
+        "question": "Does gaining or losing votes predict cabinet entry beyond the coalition opportunities created by the seat distribution?",
+        "method": "The authors analyzed 3,385 party-episode observations from 1945–2024. A two-stage model estimated structural entry probabilities using coalition attributes and persistent party tendencies, then tested vote changes by incumbency and bargaining timing; 1,500 bootstrap repetitions propagated uncertainty across stages.",
+        "limitations": "Unmeasured election-time shocks could affect both vote losses and coalition appeal. The study cannot distinguish partner rejection, reputational concerns or voluntary withdrawal; vote-gain estimates have wide uncertainty."
+      },
+      "explainer": {
+        "finding": "The incumbent-loss association was concentrated immediately after elections and weakened between elections. No comparable loss penalty was established for opposition parties.",
+        "method": "The comparison accounts for seat-based coalition possibilities before examining whether electoral trajectories explain additional differences.",
+        "meaning": "A party may still be needed for a majority after losing votes. Its seat count and its recent electoral trajectory are different pieces of information.",
+        "limits": "This covers cabinet entry in European parliamentary systems, not every democracy or the number of ministries a party receives. A missing clear bonus is not proof that gains never matter.",
+        "source": "https://www.cambridge.org/core/journals/american-political-science-review/article/from-ballot-box-to-cabinet-table-electoral-trajectories-and-government-participation-in-multiparty-democracies/2A2BE208A7D3AB3AD9750C9139C480AE",
+        "background": "#/politics/parties"
+      },
+      "verified": "2026-12-04",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-04",
+        "sourceRead": "https://www.cambridge.org/core/journals/american-political-science-review/article/from-ballot-box-to-cabinet-table-electoral-trajectories-and-government-participation-in-multiparty-democracies/2A2BE208A7D3AB3AD9750C9139C480AE",
+        "decision": "include",
+        "reason": "Read the primary article’s structural-baseline construction, multilevel participation model, full-procedure bootstrap approach, sample, conditional results and explicit limits on perceptual interpretation. Institutional research about coalition formation, not campaign coverage or party advocacy. Reports conditional associations and uncertainty without claiming randomized causality or direct observation of negotiator motives."
+      },
+      "added": "2026-12-04"
     }
   ]
 }
