@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1323,6 +1323,44 @@
         "reason": "Read the primary article's archaeological context, surface analysis, metallography, comparative discussion and conclusions. The corselet reconstruction, pigment identification and proposed metal-production pathway have different evidentiary strengths. Retains corrosion, small analytical sample, unknown owner and uncertain military representativeness; does not attribute the armour to the emperor or assert an established earliest date."
       },
       "added": "2026-11-29"
+    },
+    {
+      "id": "lescano-chimu-landscape-survey-2026",
+      "title": "The Lescano archaeological complex: a Chimú agricultural landscape in the Chicama Valley, north coast of Peru",
+      "headline": "Mapping fields and canals reveals a Chimú agricultural landscape",
+      "authors": "Henry Tantaleán, Julio Bendezú-Sarmiento, Juan Manuel Quispe-Baquedano, Isaac Santiago, Carito Tavera-Medina, José Roman and Sayury Sanandres",
+      "venue": "Antiquity",
+      "year": 2026,
+      "date": "2026-12-03",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/lescano-archaeological-complex-a-chimu-agricultural-landscape-in-the-chicama-valley-north-coast-of-peru/E435626B70A0B315B95BA184ABCE824F",
+      "doi": "10.15184/aqy.2026.10490",
+      "topic": "agricultural-landscapes",
+      "chapter": "ancient-americas-africa",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "A new survey of the previously documented Lescano complex in coastal Peru maps roughly 125 hectares of ancient fields alongside canals, a fortified settlement and a monumental enclosure. Studying their arrangement helps explain how irrigation and settlement fitted together. Attribution to the Chimú rests on surface pottery, field forms and canal connections; the report does not provide an excavated building sequence.",
+      "evidence": {
+        "question": "How were Lescano’s agricultural fields, water channels and built structures arranged across the landscape?",
+        "method": "A systematic walking survey combined GPS coordinates, georeferenced drone photographs, ground photographs and survey forms in a geographic information system, supplemented by satellite images.",
+        "limitations": "Surface associations do not establish the construction date or function of every feature. Looting and modern industrial expansion threaten preservation, and the authors call for further research into social activities."
+      },
+      "explainer": {
+        "finding": "The survey recorded 24 rectangular structures within a walled area of about 34 hectares and traced a stone alignment for about four kilometres, longer than a previous estimate.",
+        "method": "Ground observations and aerial mapping connected features that are harder to understand when examined separately.",
+        "meaning": "A canal feeding fields beside a prominent settlement can reveal how water, farming and settlement were organized together. The authors interpret this arrangement as a planned landscape associated with the Chimú state.",
+        "limits": "The stone alignment’s function is contested: the authors interpret it as a geoglyph and path, while another study proposed an unfinished wall. The survey does not directly establish who controlled the labor or how much food the fields produced.",
+        "source": "https://www.cambridge.org/core/journals/antiquity/article/lescano-archaeological-complex-a-chimu-agricultural-landscape-in-the-chicama-valley-north-coast-of-peru/E435626B70A0B315B95BA184ABCE824F",
+        "background": "#/history/ancient-americas-africa"
+      },
+      "verified": "2026-12-06",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-06",
+        "sourceRead": "https://www.cambridge.org/core/journals/antiquity/article/lescano-archaeological-complex-a-chimu-agricultural-landscape-in-the-chicama-valley-north-coast-of-peru/E435626B70A0B315B95BA184ABCE824F",
+        "decision": "include",
+        "reason": "Read the primary Project Gallery report, including introduction, survey methods, all four site sectors, chronology and conclusions. Separates mapped dimensions and surface evidence from interpretations of administration and a contested stone alignment. Describes an updated survey of a previously documented complex, not a newly discovered civilization or an excavated chronology."
+      },
+      "added": "2026-12-06"
     }
   ]
 }
