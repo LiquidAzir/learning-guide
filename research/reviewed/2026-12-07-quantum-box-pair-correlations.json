@@ -1,0 +1,39 @@
+{
+  "subject": "mathematics",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-07",
+    "sourceRead": "https://link.springer.com/article/10.1007/s00222-026-01463-z",
+    "decision": "include",
+    "reason": "Read the primary introduction and Theorems 1.1-1.3, the counting-to-theta-function reduction, Section 3 asymptotic argument, and the escape-of-mass and avoidance proof strategy. Explains the specific pair-correlation theorem, explicit arithmetic assumptions and limiting regime; does not claim independent proof verification, nearest-neighbour gap statistics, or a full resolution of Berry-Tabor."
+  },
+  "item": {
+    "id": "three-dimensional-box-pair-correlations-2026",
+    "title": "Values of ternary quadratic forms at integers and the Berry-Tabor conjecture for 3-tori",
+    "headline": "A deterministic quantum model matches one statistic of randomness",
+    "authors": "Wooyeon Kim, Jens Marklof and Matthew Welsh",
+    "venue": "Inventiones mathematicae",
+    "year": 2026,
+    "date": "2026-11-20",
+    "url": "https://link.springer.com/article/10.1007/s00222-026-01463-z",
+    "doi": "10.1007/s00222-026-01463-z",
+    "topic": "spectral-statistics",
+    "chapter": "probability",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "The energy levels of an ideal quantum particle in a rectangular box follow an exact formula. Yet a new proof shows that, for certain three-dimensional boxes, their pair correlations approach those of randomly scattered points after rescaling to a common average spacing. The result requires arithmetic conditions on the box proportions and establishes one part of the Berry–Tabor conjecture, not its full prediction.",
+    "evidence": {
+      "question": "When do pairs of energy levels in a three-dimensional rectangular box have the local statistics of a Poisson process?",
+      "method": "The authors express energy differences as values of quadratic forms at integer points, transform the counting problem into theta-function averages, and combine equidistribution results with estimates controlling large contributions. This is a mathematical proof for an ideal model.",
+      "limitations": "The theorem concerns an asymptotic pair statistic under Diophantine conditions on squared side-length ratios. It does not prove the distribution of consecutive gaps or all higher-order correlations."
+    },
+    "explainer": {
+      "finding": "For qualifying boxes, the rescaled number of level pairs with a given range of separations approaches the Poisson prediction as more levels are included.",
+      "method": "The proof converts a question about energy levels into one about counting integer points, then controls the counting error in the required shrinking intervals.",
+      "meaning": "An exact formula can produce random-looking statistics. One permitted box has side lengths 1, the cube root of 2, and its reciprocal; nothing about its dimensions is sampled randomly.",
+      "limits": "The squared side-length ratios must resist overly close rational approximation. The result does not cover every box, and matching a pair statistic alone does not establish complete randomness.",
+      "source": "https://link.springer.com/article/10.1007/s00222-026-01463-z",
+      "background": "#/mathematics/probability"
+    }
+  }
+}
