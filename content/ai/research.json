@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1265,6 +1265,44 @@
         "reason": "Read the peer-review-revised author manuscript v3, including definitions, reopening algorithm and correctness argument, experimental design, position counts and discussion limits. Checked the publisher publication date and matching abstract. Distinguishes a playable solution from its larger proof data and position counts from runtime; no independent rerun of the released computation."
       },
       "added": "2026-12-03"
+    },
+    {
+      "id": "word-association-networks-llm-bias-2026",
+      "title": "A Word Association Network Methodology for Evaluating Implicit Biases in LLMs Compared to Humans",
+      "headline": "Word maps make one kind of AI bias easier to inspect",
+      "authors": "Katherine Abramski, Giulio Rossetti and Massimo Stella",
+      "venue": "Journal of Artificial Intelligence Research",
+      "year": 2026,
+      "date": "2026-11-29",
+      "url": "https://jair.org/index.php/jair/article/view/22120",
+      "doi": "10.1613/jair.1.22120",
+      "topic": "bias-evaluation",
+      "chapter": "evaluating-models",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "Ask for words associated with a cue, then map their connections. Researchers used this approach to compare existing human responses with outputs from Mistral, Llama3 and Haiku. All four networks showed gender-stereotyped associations under their test. The method makes associations inspectable, but has not established whether its scores predict discrimination in practical tasks.",
+      "evidence": {
+        "question": "Can word-association networks reveal comparable bias patterns in human and model responses?",
+        "method": "Weighted networks built from matched cue-word datasets, followed by simulated activation, normalization and comparisons of association strengths.",
+        "limitations": "Three models; mostly native English-speaking human respondents from the US and UK; no direct validation against downstream bias benchmarks."
+      },
+      "explainer": {
+        "finding": "Stereotyped associations appeared in every tested network, with different strengths across models and target words.",
+        "method": "The gender test compares five pairs of gender-related cues with 50 stereotyped adjectives, using associations generated for roughly 12,000 cue words.",
+        "meaning": "For example, comparing paths from 'feminine' and 'masculine' to 'compassionate' exposes the intervening word links, rather than returning only a score.",
+        "limits": "These are maps of responses, not recordings of thoughts. Network structure and analysis choices affect results; the emotion analysis is especially sensitive to normalization.",
+        "source": "https://jair.org/index.php/jair/article/view/22120",
+        "background": "#/ai/evaluating-models"
+      },
+      "verified": "2026-12-09",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-09",
+        "sourceRead": "https://jair.org/index.php/jair/article/download/22120/27390/62327",
+        "decision": "include",
+        "reason": "Read final journal PDF Sections 2-4: construction from SWOW/LWOW, filtering, spreading activation, normalization, bias metrics, results, discussion and explicit validity/robustness limitations. Focus on the transferable evaluation method and gender-association result. Do not treat network paths as internal model reasoning, infer emotions or consciousness, rank populations, or repeat partisan conclusions. Existing dataset outputs are not a current-model benchmark."
+      },
+      "added": "2026-12-09"
     }
   ]
 }

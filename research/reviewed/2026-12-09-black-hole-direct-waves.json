@@ -1,0 +1,39 @@
+{
+  "subject": "physics",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-09",
+    "sourceRead": "https://journals.aps.org/prl/pdf/10.1103/xftt-2n6t",
+    "decision": "include",
+    "reason": "Read the final six-page primary paper, including numerical waveform selection, least-squares and Bayesian fits, uncertainty treatment, free-frequency tests, rational filtering, figures and discussion. Main example CCE:0004 supports the distinction between a useful waveform component and a reliable horizon measurement. Supplementary simulations were not independently reviewed; no claim of a new detector observation or code reproduction."
+  },
+  "item": {
+    "id": "black-hole-direct-wave-model-2026",
+    "title": "Modeling Direct Waves in Binary Black Hole Ringdowns",
+    "headline": "A better black-hole signal model is not a direct view of the horizon",
+    "authors": "Richard Dyer, Adrian Ka-Wai Chung and Christopher J. Moore",
+    "venue": "Physical Review Letters",
+    "year": 2026,
+    "date": "2026-12-08",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/xftt-2n6t",
+    "doi": "10.1103/xftt-2n6t",
+    "topic": "black-hole-ringdowns",
+    "chapter": "general-relativity",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "After black holes merge, their gravitational-wave signal fades in a ringdown. Adding a 'direct wave' component improves fits to simulated ringdowns. But its fitted frequency changes with the analysis, weakening the idea that this component directly measures the event horizon. This is a simulation study, not a new observation by gravitational-wave detectors.",
+    "evidence": {
+      "question": "Can a direct-wave component reliably reveal horizon properties?",
+      "method": "Fits to numerical-relativity waveforms, chiefly an equal-mass, rapidly spinning merger, using Bayesian model comparisons and filtering of known modes.",
+      "limitations": "Recovered frequencies depend on fitting time and included modes; late-time constraints weaken."
+    },
+    "explainer": {
+      "finding": "An extra fading oscillation helps describe the simulated signal, but its frequency does not reliably approach the proposed horizon value.",
+      "method": "The authors compared fits with and without the component, then let its frequency vary and checked the residual after filtering other modes.",
+      "meaning": "Think of separating the fading tones of a bell: finding another useful tone does not automatically establish which physical feature produced it.",
+      "limits": "The result questions this particular horizon interpretation; it neither disproves general relativity nor establishes performance on noisy detector data.",
+      "source": "https://journals.aps.org/prl/abstract/10.1103/xftt-2n6t",
+      "background": "#/physics/general-relativity"
+    }
+  }
+}
