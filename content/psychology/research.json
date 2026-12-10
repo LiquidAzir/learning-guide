@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "note": "Curated primary sources checked on 2026-09-07. Publication dates retain their available precision. Source checks do not establish independent replication. See RESEARCH_POLICY.md for selection rules.",
   "items": [
     {
@@ -417,6 +417,44 @@
         "reason": "Followed the December research briefing to the original November study. Read the U-maze protocol, stress-score construction, ripple-disruption results and delayed-stimulation controls, animal and stimulation methods, statistics and discussion of alternative mechanisms. Distinguishes measured mouse physiology from subjective experience or human treatment advice; no independent replication claimed."
       },
       "added": "2026-12-04"
+    },
+    {
+      "id": "mouse-cortico-thalamic-basal-ganglia-map-2026",
+      "title": "The input–output connectivity of the cortico–thalamic–basal ganglia network and its molecular underpinnings",
+      "headline": "A mouse brain map shows parallel routes and places where they meet",
+      "authors": "Shenqin Yao, Hannah Choi, Eric M. Li and colleagues",
+      "venue": "Nature Neuroscience",
+      "year": 2026,
+      "date": "2026-12-09",
+      "url": "https://www.nature.com/articles/s41593-026-02525-4",
+      "doi": "10.1038/s41593-026-02525-4",
+      "topic": "brain-connectivity",
+      "chapter": "networks",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "A mouse study maps connections linking the cortex, thalamus and basal ganglia. Five corresponding groups of regions form parallel routes, with connections between groups at particular junctions. Combining tracing with gene-expression data also helps identify participating neuron types. This anatomical map shows possible routes, not what signals actually do during behavior.",
+      "evidence": {
+        "question": "How are these brain regions connected and organized?",
+        "method": "A resource of 851 viral-tracing experiments, integrated with earlier projection maps and cell-type measurements in adult mice.",
+        "limitations": "Coverage is incomplete; connections between thalamic nuclei were excluded because injection-site contamination was difficult to separate."
+      },
+      "explainer": {
+        "finding": "Closely connected groups coexist with junctions linking different groups.",
+        "method": "Researchers labeled input neurons, registered brain images to a common atlas and grouped regions by connectivity.",
+        "meaning": "Like a transport map, the result helps distinguish separate routes from interchanges where traffic could converge.",
+        "limits": "A route's existence does not measure its use or electrical influence. Mouse anatomy alone cannot establish human cognition or consciousness.",
+        "source": "https://www.nature.com/articles/s41593-026-02525-4",
+        "background": "#/psychology/networks"
+      },
+      "verified": "2026-12-10",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-10",
+        "sourceRead": "https://www.nature.com/articles/s41593-026-02525-4",
+        "decision": "include",
+        "reason": "Read primary mapping and modularity results, selected cell-type validation, discussion, animal subjects, tracing/quantification, exclusions and analysis methods. Focuses on anatomical organization and sampling boundaries. Does not claim a complete synapse-level connectome, measured information flow, a consciousness test or independent reproduction."
+      },
+      "added": "2026-12-10"
     }
   ]
 }

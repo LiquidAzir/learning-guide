@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "note": "Curated primary sources checked on 2026-09-07. Publication dates retain their available precision. Source checks do not establish independent replication. See RESEARCH_POLICY.md for selection rules.",
   "items": [
     {
@@ -561,6 +561,44 @@
         "reason": "Read the primary article’s structural-baseline construction, multilevel participation model, full-procedure bootstrap approach, sample, conditional results and explicit limits on perceptual interpretation. Institutional research about coalition formation, not campaign coverage or party advocacy. Reports conditional associations and uncertainty without claiming randomized causality or direct observation of negotiator motives."
       },
       "added": "2026-12-04"
+    },
+    {
+      "id": "colombia-alignment-ghost-students-2026",
+      "title": "Birds of a Feather Collude Together: Subnational Alignment and Corruption",
+      "headline": "School-funding records reveal a cost of weak oversight in Colombia",
+      "authors": "Leopoldo Fergusson, Arturo Harker Roa, Carlos Molina and Juan Camilo Yamín Silva",
+      "venue": "American Political Science Review",
+      "year": 2026,
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1017/S0003055426102093",
+      "doi": "10.1017/S0003055426102093",
+      "topic": "public-service-accountability",
+      "chapter": "accountability",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "Colombia's 2012 school audit exposed students listed on funding records who did not exist. Comparing close 2011 mayoral elections, researchers estimate 1.2–1.7 percentage points more fabricated enrollment where the winner shared the governor's party. They found no improvement in measured educational outcomes. The result concerns this institutional setting and competitive elections, not political alignment everywhere.",
+      "evidence": {
+        "question": "Does shared party affiliation across government levels affect fabricated school enrollment?",
+        "method": "Regression discontinuity comparing narrow wins and losses, linked to audited school records; uncertainty clustered by municipality.",
+        "limitations": "Causal interpretation requires comparable municipalities around the win–loss threshold. Checks support, but cannot prove, that assumption."
+      },
+      "explainer": {
+        "finding": "The estimated increase was concentrated in places with weaker institutions.",
+        "method": "The study compares places just across an election threshold rather than all aligned and unaligned governments.",
+        "meaning": "If funding follows enrollment, adding names to a register can increase transfers without adding students to classrooms.",
+        "limits": "The audit measures fabricated enrollment, not every subsequent use of the money. These estimates need not apply to noncompetitive elections.",
+        "source": "https://doi.org/10.1017/S0003055426102093",
+        "background": "#/politics/accountability"
+      },
+      "verified": "2026-12-10",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-10",
+        "sourceRead": "https://www.cambridge.org/core/journals/american-political-science-review/article/birds-of-a-feather-collude-together-subnational-alignment-and-corruption/7B9670E088C9CD1CCBAFDA87C27E67D7",
+        "decision": "include",
+        "reason": "Read primary audit construction, close-election design, main estimates, robustness and identification diagnostics, educational outcomes, patronage evidence and conclusion. Teaches administrative incentives and causal-inference limits using historical data; no campaign coverage or party advocacy. Supplementary analyses are described as reported in the main article, not independently reproduced."
+      },
+      "added": "2026-12-10"
     }
   ]
 }
