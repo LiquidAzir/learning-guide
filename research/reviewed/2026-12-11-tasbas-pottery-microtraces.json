@@ -1,0 +1,39 @@
+{
+  "subject": "history",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-11",
+    "sourceRead": "https://www.cambridge.org/core/journals/antiquity/article/bronze-age-pottery-sherd-from-tasbas-kazakhstan-reveals-synchronous-economic-behaviours/DA67737F1DC4147F734E6DA9E59492A4",
+    "decision": "include",
+    "reason": "Read the complete primary Project Gallery article, including selection, molecular and isotope analyses, impression casting, microscopy, dating, results and interpretation. Distinguishes measured traces from reconstruction of shared activity space; one selected sherd cannot quantify community-wide habits or identify the textile fibre. Uses the broad archaeological period rather than relying on the HTML table's inconsistent isotope transcription."
+  },
+  "item": {
+    "id": "tasbas-pottery-microtraces-2026",
+    "title": "A Bronze Age pottery sherd from Tasbas, Kazakhstan, reveals synchronous economic behaviours",
+    "headline": "One broken pot preserves clues to cooking, cloth and craftwork",
+    "authors": "Paula Naify Doumani Dupuy, Eiko Endo, Yuka Sasaki and colleagues",
+    "venue": "Antiquity, Project Gallery",
+    "year": 2026,
+    "date": "2026-12-09",
+    "url": "https://doi.org/10.15184/aqy.2026.10488",
+    "doi": "10.15184/aqy.2026.10488",
+    "topic": "archaeological-methods",
+    "chapter": "ancient-bronze-age",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "A plain pottery fragment from Tasbas, Kazakhstan, carries a millet-related molecule in its burnt food crust, grain impressions in its clay and a woven-cloth imprint. Together, these traces connect cooking and craftwork near the end of the second millennium BC. This unusually informative object does not establish how common those practices were.",
+    "evidence": {
+      "question": "What everyday activities can an undecorated pottery fragment preserve?",
+      "method": "One sherd selected from 432: residue chemistry, isotope analysis, radiocarbon dating and microscopy of silicone impression casts.",
+      "limitations": "The cloth imprint is too shallow to identify its fibre; the study focuses on one object."
+    },
+    "explainer": {
+      "finding": "Chemical and physical traces support millet preparation and contact between pottery and woven cloth.",
+      "method": "Residue analysis identifies miliacin, associated with broomcorn millet; casts reveal grain shapes and weave structure.",
+      "meaning": "A grain trapped in wet clay records pot-making, while burnt food records later use. One fragment can preserve different stages of its history.",
+      "limits": "Shared workspace and cloth-assisted moulding are interpretations of the traces, not direct observations of people working together.",
+      "source": "https://doi.org/10.15184/aqy.2026.10488",
+      "background": "#/history/ancient-bronze-age"
+    }
+  }
+}
