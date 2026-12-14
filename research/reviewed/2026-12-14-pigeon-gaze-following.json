@@ -1,0 +1,39 @@
+{
+  "subject": "biology",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-14",
+    "sourceRead": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004106",
+    "decision": "include",
+    "reason": "Read primary main-text results, discussion, experimental design, tracking and transmission analyses. Teaches social information use; keeps model-based inference separate from measured gaze and untested survival benefits. Supplementary analyses were not independently reproduced."
+  },
+  "item": {
+    "id": "pigeon-gaze-following-2026",
+    "title": "Pigeons rapidly transmit information about predator location through gaze-following",
+    "headline": "A flock-mate's gaze can point a pigeon toward danger",
+    "authors": "Mathilde Delacoux, Michael Chimento and Fumihiro Kano",
+    "venue": "PLOS Biology",
+    "year": 2026,
+    "date": "2026-12-08",
+    "url": "https://doi.org/10.1371/journal.pbio.3004106",
+    "doi": "10.1371/journal.pbio.3004106",
+    "topic": "collective-behavior",
+    "chapter": "ecology",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "Foraging pigeons appeared to use flock-mates' gaze to locate a simulated threat. Models incorporating gaze direction predicted detection better than models based only on individual information. This laboratory study measured looking behavior, not survival in the wild.",
+    "evidence": {
+      "question": "Can gaze help a flock locate danger?",
+      "method": "Twenty pigeons, in changing groups of ten, faced 24 simulated predator events; motion capture and Bayesian models tracked information spread.",
+      "limitations": "Gaze was inferred from head orientation; threat recognition was not established."
+    },
+    "explainer": {
+      "finding": "Gaze direction explained responses better than alternative cues such as walking or raising the head.",
+      "method": "Researchers compared detection models using reconstructed visual fields and different behavioral cues.",
+      "meaning": "A neighbor's look can suggest where to check before fleeing, without an intentional warning.",
+      "limits": "Most detections were individual. Reduced false alarms and benefits under natural predation remain untested.",
+      "source": "https://doi.org/10.1371/journal.pbio.3004106",
+      "background": "#/biology/ecology"
+    }
+  }
+}

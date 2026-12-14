@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-14",
   "note": "Curated primary studies checked on 2026-09-08. The collection includes recent work and earlier background studies; publication dates are preserved. Source checks do not establish independent replication.",
   "items": [
     {
@@ -533,6 +533,44 @@
         "reason": "Read the primary theoretical article's empirical contrasts, proposed structure and open predictions, and followed its evidence to the companion primary study at https://ling.auf.net/lingbuzz/006708/current.pdf. Keeps the grammatical analysis distinct from the 407-speaker rating study; geographic-size restrictions rest on consultant judgments, and age differences do not establish change over time."
       },
       "added": "2026-11-23"
+    },
+    {
+      "id": "language-sound-similarity-serudung-murut-2026",
+      "title": "How language experience reshapes the P-Map: The case of final nasalization in Serudung Murut",
+      "headline": "Which speech sounds seem alike depends partly on language experience",
+      "authors": "Jian-Leat Siah",
+      "venue": "Glossa: a journal of general linguistics",
+      "year": 2026,
+      "date": "2026-12-11",
+      "url": "https://doi.org/10.16995/glossa.29342",
+      "doi": "10.16995/glossa.29342",
+      "topic": "speech-perception",
+      "chapter": "sounds",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "American English listeners most often confused word-final voiced stops with their voiceless counterparts. Serudung Murut listeners showed a different pattern: nasal endings became relatively more confusable, especially among more proficient speakers. The comparison suggests that language experience shapes perceived similarity, but it did not randomly assign language experience or track learning over time.",
+      "evidence": {
+        "question": "Are speech-sound similarity judgments fixed across language backgrounds?",
+        "method": "After exclusions, 136 American English listeners and 25 Malay-bilingual Serudung Murut listeners compared three spoken forms per trial; Bayesian models analyzed errors.",
+        "limitations": "English testing was online; Murut testing was in person with different fillers. Proficiency was self-reported; nasal stimuli lacked the language's usual laryngealization."
+      },
+      "explainer": {
+        "finding": "Across all Murut listeners, nasalization and devoicing were not credibly different; advanced speakers confused nasalization more.",
+        "method": "Listeners selected which outer recording matched the middle one. More errors indicated greater confusability.",
+        "meaning": "An ending like b changing to m can sound like a smaller difference to listeners familiar with that alternation.",
+        "limits": "This specific task does not measure overall hearing or language ability. The account uses the author's forthcoming manuscript.",
+        "source": "https://drive.google.com/file/d/1H8UcDuW8SNEnlXzqvlxjwOKTMYIEqMh-/view",
+        "background": "#/linguistics/sounds"
+      },
+      "verified": "2026-12-14",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-14",
+        "sourceRead": "https://drive.google.com/file/d/1H8UcDuW8SNEnlXzqvlxjwOKTMYIEqMh-/view",
+        "decision": "include",
+        "reason": "Read the author's forthcoming Glossa manuscript linked from his publications page: language background, both experiments' participants, stimuli, procedures, results, general discussion on perception and conclusion. Journal page blocked by Anubis; publication date corroborated by Crossref and UCLA's December 11 publication announcement. Summarizes perception findings only, not the proposed historical reconstruction. Preserves aggregate uncertainty, bilingual histories, exclusions and setting differences; proficiency association is not a training experiment."
+      },
+      "added": "2026-12-14"
     }
   ]
 }
