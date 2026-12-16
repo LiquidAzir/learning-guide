@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-16",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1125,6 +1125,44 @@
         "reason": "Read the primary introduction and Theorems 1.1-1.3, the counting-to-theta-function reduction, Section 3 asymptotic argument, and the escape-of-mass and avoidance proof strategy. Explains the specific pair-correlation theorem, explicit arithmetic assumptions and limiting regime; does not claim independent proof verification, nearest-neighbour gap statistics, or a full resolution of Berry-Tabor."
       },
       "added": "2026-12-07"
+    },
+    {
+      "id": "affine-symmetry-groups-2026",
+      "title": "Affine groups acting properly discontinuously",
+      "headline": "A symmetry conjecture holds through six dimensions",
+      "authors": "Herbert Abels, Gregory A. Margulis, Raz Slutsky and Gregory A. Soifer",
+      "venue": "Inventiones mathematicae",
+      "year": 2026,
+      "date": "2026-12-11",
+      "url": "https://doi.org/10.1007/s00222-026-01465-x",
+      "doi": "10.1007/s00222-026-01465-x",
+      "topic": "geometry-and-symmetry",
+      "chapter": "geometry",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "The authors prove the Auslander conjecture through dimension six: affine symmetry groups with properly discontinuous actions and compact quotients must be virtually solvable. These conditions restrict how transformations can overlap and cover space. The result does not settle dimensions seven and above.",
+      "evidence": {
+        "question": "How complicated can such affine symmetry groups be?",
+        "method": "A mathematical proof eliminates possible non-solvable structures using dynamics and cohomological arguments.",
+        "limitations": "Both geometric assumptions matter; dropping compactness permits counterexamples."
+      },
+      "explainer": {
+        "finding": "Apart from a finite extension, the groups can be built in layers whose successive pieces commute: within each piece, the order of operations does not matter.",
+        "method": "In the final six-dimensional case, certain transformations would force overlaps incompatible with proper discontinuity.",
+        "meaning": "Integer translations repeat a square across a plane. The theorem constrains more general affine patterns, allowing linear distortions as well as translations.",
+        "limits": "'Solvable' describes algebraic structure, not computational ease. Higher dimensions need additional ideas.",
+        "source": "https://doi.org/10.1007/s00222-026-01465-x",
+        "background": "#/mathematics/geometry"
+      },
+      "verified": "2026-12-16",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-16",
+        "sourceRead": "https://link.springer.com/article/10.1007/s00222-026-01465-x",
+        "decision": "include",
+        "reason": "Read primary definitions, theorem statements, proof strategy, direction lemma, opposite-sign construction overview, concluding dimension-six argument and higher-dimensional obstacles. Reports the published theorem without claiming independent verification of every technical lemma. Preserves proper discontinuity, compact quotient and dimension restrictions; the square-grid analogy illustrates the setup, not the full proof."
+      },
+      "added": "2026-12-16"
     }
   ]
 }
