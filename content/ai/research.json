@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-17",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1303,6 +1303,44 @@
         "reason": "Read final journal PDF Sections 2-4: construction from SWOW/LWOW, filtering, spreading activation, normalization, bias metrics, results, discussion and explicit validity/robustness limitations. Focus on the transferable evaluation method and gender-association result. Do not treat network paths as internal model reasoning, infer emotions or consciousness, rank populations, or repeat partisan conclusions. Existing dataset outputs are not a current-model benchmark."
       },
       "added": "2026-12-09"
+    },
+    {
+      "id": "continuous-time-pathfinding-2026",
+      "title": "Revisiting Conflict-Based Search with Continuous-Time",
+      "headline": "Letting robots wait any amount of time changes a planning guarantee",
+      "authors": "Andy Li, Zhe Chen, Mor Vered and Daniel Harabor",
+      "venue": "Journal of Artificial Intelligence Research",
+      "year": 2026,
+      "date": "2026-12-11",
+      "url": "https://doi.org/10.1613/jair.1.19338",
+      "doi": "10.1613/jair.1.19338",
+      "topic": "multi-agent-planning",
+      "chapter": "frontier",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "summary": "Continuous-time Conflict-Based Search coordinates agents without collisions. The authors show that, when waits can have arbitrary durations, its conflict rules can discard valid routes or keep searching indefinitely. The familiar guarantee of finding the best solution therefore needs tighter assumptions; this is a theoretical analysis, not a robot trial.",
+      "evidence": {
+        "question": "Does the planner always find a solution when one exists?",
+        "method": "Proof arguments and constructed counterexamples with circular agents moving at constant speed along graph edges.",
+        "limitations": "These modeled failures do not measure failure rates in deployed robots."
+      },
+      "explainer": {
+        "finding": "One interpretation excludes too many routes; another leaves infinitely many slightly different waits to consider.",
+        "method": "A three-agent example has a collision-free schedule that the constraints eliminate. Revised constraints can still fail to terminate.",
+        "meaning": "Imagine delivery robots sharing a junction. Allowing a pause of any length changes the search problem compared with allowing only fixed waiting increments.",
+        "limits": "With fixed waiting increments, the paper establishes a restricted guarantee. General continuous-time guarantees remain unresolved. This review uses the November 2026 author manuscript.",
+        "source": "https://arxiv.org/html/2501.07744v4",
+        "background": "#/ai/frontier"
+      },
+      "verified": "2026-12-17",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-17",
+        "sourceRead": "https://arxiv.org/html/2501.07744v4",
+        "decision": "include",
+        "reason": "Read the November 18, 2026 author manuscript: problem assumptions, both constraint interpretations, three-agent counterexample, shift-constraint nontermination argument, discrete-wait guarantee and numerical limitations. Crossref confirms the matching title, authors and December 11 journal date; journal full text was inaccessible. Reports the authors' theoretical analysis, not independently reproduced code or a complete independent proof audit. Teaches why an algorithm's guarantees depend on its model of time."
+      },
+      "added": "2026-12-17"
     }
   ]
 }
