@@ -1,0 +1,39 @@
+{
+  "subject": "psychology",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-19",
+    "sourceRead": "https://www.nature.com/articles/s41593-026-02494-8",
+    "decision": "include",
+    "reason": "Read primary methods, reliability results, network analyses and limitations. Teaches measurement reliability; no diagnostic or longitudinal developmental claim."
+  },
+  "item": {
+    "id": "child-brain-map-reliability-2026",
+    "title": "Characterizing brain network topography in children with precision neuroimaging",
+    "headline": "Repeated scans make children's brain-network maps more reliable",
+    "authors": "Damion V. Demeter, Matthew Feigelis and colleagues",
+    "venue": "Nature Neuroscience",
+    "year": 2026,
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1038/s41593-026-02494-8",
+    "doi": "10.1038/s41593-026-02494-8",
+    "topic": "brain-mapping",
+    "chapter": "networks",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "Repeated resting-state fMRI scans of 12 children aged 8–12 produced stable individual connectivity maps. Roughly 45 minutes of usable data achieved high reliability for most children assessed. More scanning improves measurement, but this small, varied sample does not establish a diagnostic test.",
+    "evidence": {
+      "question": "How much scanning supports reproducible individual maps?",
+      "method": "Three to twelve visits per child; motion filtering and independent data-split comparisons.",
+      "limitations": "Reliability analysis included 11 children with sufficient usable data."
+    },
+    "explainer": {
+      "finding": "Connectivity estimates typically approached 0.9 agreement with a separate 60-minute reference sample.",
+      "method": "Researchers compared correlations in blood-oxygen signals across cortical locations, not direct wiring measurements.",
+      "meaning": "Like estimating traffic from several observation periods, repeated sampling helps separate stable patterns from momentary fluctuations.",
+      "limits": "Child–adult differences were cross-sectional, with acquisition differences; they cannot show how an individual brain changes with age.",
+      "source": "https://www.nature.com/articles/s41593-026-02494-8",
+      "background": "#/psychology/networks"
+    }
+  }
+}

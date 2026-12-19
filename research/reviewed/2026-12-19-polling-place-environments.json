@@ -1,0 +1,39 @@
+{
+  "subject": "politics",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-19",
+    "sourceRead": "https://www.cambridge.org/core/journals/american-political-science-review/article/does-the-built-environment-shape-voter-participation-learning-from-polling-place-imagery-in-mexico/6EF3B9D9F40378C9BB2BDA609C655166",
+    "decision": "include",
+    "reason": "Read primary data, model evaluation, explanations, within-precinct design and causal caveats. Institutional-access research; no campaign messaging or partisan recommendations."
+  },
+  "item": {
+    "id": "polling-place-environments-2026",
+    "title": "Does the Built Environment Shape Voter Participation? Learning from Polling Place Imagery in Mexico",
+    "headline": "Polling-place images contain clues about turnout in Mexico",
+    "authors": "Tesalia Rizzo and Aditya Dasgupta",
+    "venue": "American Political Science Review",
+    "year": 2026,
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.1017/S0003055426102251",
+    "doi": "10.1017/S0003055426102251",
+    "topic": "electoral-administration",
+    "chapter": "voting",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "Using imagery of 80,915 polling places in Mexico's 2021 elections, researchers predicted about 36% of turnout variation in held-out locations. Comparisons within precincts support a possible environmental influence, but do not isolate the causal effect of any particular building feature.",
+    "evidence": {
+      "question": "Does the physical voting environment help explain participation?",
+      "method": "EfficientNet image models, held-out evaluation and within-precinct comparisons exploiting surname-based voter assignment.",
+      "limitations": "Unmeasured location characteristics could still confound causal interpretation."
+    },
+    "explainer": {
+      "finding": "Tree cover and spacious public buildings were associated with higher model predictions.",
+      "method": "Image explanations and a simpler regression described model behavior; neither identifies a feature's treatment effect.",
+      "meaning": "Two nearby polling sites can serve similar populations yet offer different physical settings, illustrating a potential institutional access barrier.",
+      "limits": "Heat, pandemic conditions and insecurity shaped this setting. The study cannot establish what adding shade alone would change elsewhere.",
+      "source": "https://doi.org/10.1017/S0003055426102251",
+      "background": "#/politics/voting"
+    }
+  }
+}
