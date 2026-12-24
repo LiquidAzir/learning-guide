@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Learning Guide",
+  "description": "Read lessons and research on your glasses.",
+  "appearance": {
+    "theme_color": "#304FA6",
+    "icon": {
+      "src": "../display-icon.png",
+      "type": "monochrome"
+    }
+  }
+}
