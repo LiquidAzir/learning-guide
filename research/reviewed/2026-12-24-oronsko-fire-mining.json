@@ -1,0 +1,39 @@
+{
+  "subject": "history",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-24",
+    "sourceRead": "https://www.cambridge.org/core/journals/antiquity/article/palaeolithic-underground-flint-mining-and-firesetting-at-oronsko-2-poland/0B6691A4ABEC503B7320D8D2C77C3013",
+    "decision": "include",
+    "reason": "Read primary methods, excavation results, dating context, fire evidence and conclusions. Distinguishes recovered traces from inferred technique; a short Project Gallery report, not an experimental efficiency test."
+  },
+  "item": {
+    "id": "oronsko-fire-mining-2026",
+    "title": "Palaeolithic underground flint mining and fire-setting at Orońsko 2, Poland",
+    "headline": "Ice Age miners used fire to help free flint from rock",
+    "authors": "Katarzyna Kerneder-Gubała and colleagues",
+    "venue": "Antiquity — Project Gallery",
+    "year": 2026,
+    "date": "2026-12-17",
+    "url": "https://doi.org/10.15184/aqy.2026.10500",
+    "doi": "10.15184/aqy.2026.10500",
+    "topic": "prehistoric-technology",
+    "chapter": "ancient-origins",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "Heat-altered limestone, charcoal and worn tools in Polish mine shafts support deliberate fire use to extract flint roughly 12,800 years ago. The findings suggest hunter-gatherers combined heating with mechanical tools. The report reconstructs a technique from traces rather than measuring its efficiency experimentally.",
+    "evidence": {
+      "question": "How was buried flint extracted before farming?",
+      "method": "Four shafts examined through excavation, material and use-wear analysis, charcoal identification and radiocarbon dating.",
+      "limitations": "One mining complex cannot establish how widespread the practice was."
+    },
+    "explainer": {
+      "finding": "Heat damage occurs near flint-bearing layers; shaft walls and a bone tool also carry charcoal markings.",
+      "method": "Dating and geological context connect these traces with Late Palaeolithic mining.",
+      "meaning": "Instead of only striking hard limestone, miners could use heat to weaken it before removing tool-making flint.",
+      "limits": "The marks' precise purpose and a preference for pine fuel remain interpretations. This brief report does not reconstruct every working step.",
+      "source": "https://doi.org/10.15184/aqy.2026.10500",
+      "background": "#/history/ancient-origins"
+    }
+  }
+}
