@@ -1,0 +1,39 @@
+{
+  "subject": "biology",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-25",
+    "sourceRead": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004168",
+    "decision": "include",
+    "reason": "The repeated sessions show why a count can miss a change in movement. Checked the eye recordings, separate EEG comparison and the authors’ limits on interpreting awareness."
+  },
+  "item": {
+    "id": "monitoring-blinks-2026",
+    "title": "Conscious monitoring brings spontaneous blinking into voluntary motor control",
+    "headline": "Keeping track of your blinks changes how you blink",
+    "authors": "Zengbo Xie and colleagues",
+    "venue": "PLOS Biology",
+    "year": 2026,
+    "date": "2026-12-22",
+    "doi": "10.1371/journal.pbio.3004168",
+    "topic": "motor-control",
+    "chapter": "brain",
+    "summary": "When volunteers started reporting each blink, they blinked less often and their eyelids made bigger movements. By the tenth round, the group’s blink rate had returned to its usual level, but the movements were still larger. The experiment leaves open whether awareness itself or the effort to keep track made the difference.",
+    "evidence": {
+      "question": "Can you notice each blink and still blink as usual?",
+      "method": "Researchers analyzed eye videos from 23 adults aged 18 to 28. After six minutes looking at a fixed point, they spent ten more six-minute rounds pressing a key whenever they noticed a blink. A separate experiment recorded scalp electrical activity in 24 adults without key presses.",
+      "limitations": "The monitoring task always followed the initial recording. The team studied young adults in a lab, and the results may differ for other automatic movements."
+    },
+    "explainer": {
+      "finding": "A signal in the half-second before a blink stood out when people tracked their blinks and when they blinked on purpose. It was less pronounced during ordinary blinking.",
+      "method": "The team lined up scalp recordings with the start of each blink and averaged them. In the video experiment, they counted blinks and used changes in image brightness to estimate how far the eyelid moved.",
+      "meaning": "Imagine counting blinks in the first and last six minutes. You could get the same total twice and miss a change that shows up when you watch the eyelids move.",
+      "limits": "A shared electrical pattern cannot tell us whether someone decided to blink. Even the instruction to notice a blink gives the person a goal.",
+      "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004168",
+      "background": "#/biology/brain"
+    },
+    "url": "https://doi.org/10.1371/journal.pbio.3004168",
+    "sourceType": "Journal publication",
+    "status": "reported"
+  }
+}
