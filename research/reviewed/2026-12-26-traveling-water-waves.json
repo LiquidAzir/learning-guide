@@ -1,0 +1,39 @@
+{
+  "subject": "mathematics",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-26",
+    "sourceRead": "https://arxiv.org/pdf/2509.10318",
+    "decision": "include",
+    "reason": "Read the authors’ manuscript, especially the model, Theorem 1.4 and the proof strategy. Checked the journal’s publication date, scope and approach against the publisher text and Crossref. The moving observer makes the difference between periodic and quasiperiodic motion visible. The result concerns selected small waves in an ideal fluid."
+  },
+  "item": {
+    "id": "traveling-water-waves-2026",
+    "title": "Time quasi-periodic three-dimensional traveling gravity water waves",
+    "headline": "Some waves keep changing shape no matter how fast you follow them",
+    "authors": "Roberto Feola, Riccardo Montalto and Shulamit Terracina",
+    "venue": "Inventiones mathematicae",
+    "year": 2026,
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1007/s00222-026-01464-y",
+    "doi": "10.1007/s00222-026-01464-y",
+    "topic": "quasiperiodic-motion",
+    "chapter": "functions",
+    "sourceType": "Journal publication",
+    "status": "reported",
+    "summary": "Match the speed and direction of a single traveling wave and its crest can look frozen. Mathematicians proved that some combinations of small waves keep changing in every steadily moving frame. Their patterns come arbitrarily close to repeating without ever settling into an exact cycle. The proof applies to an idealized fluid of finite depth with a surface that repeats in space.",
+    "evidence": {
+      "question": "Can several rhythms coexist forever when the waves themselves interact?",
+      "method": "The authors started with a sum of traveling waves and corrected it step by step to satisfy the nonlinear equations. They used conservation of momentum and restrictions on depth and spatial geometry to control near coincidences between frequencies.",
+      "limitations": "Only particular small waves qualify. The model assumes a flat bottom, no viscosity and no surface tension. The theorem leaves the long-term behavior of arbitrary starting waves open."
+    },
+    "explainer": {
+      "finding": "The equations allow waves with several independent rhythms that persist for all time. Mathematicians call this motion quasiperiodic.",
+      "method": "The tricky part is that nearly matching frequencies can make a small correction huge. The team showed how to exclude troublesome depths. As the waves shrink, the fraction of the chosen depth range their proof covers approaches 100 percent.",
+      "meaning": "Imagine two lights flashing together at the start. One flashes every second, the other every √2 seconds. They’ll flash almost together again and again, but never exactly together. The surprise is that independent rhythms can survive even when waves interact.",
+      "limits": "The proof establishes that these patterns are possible. It cannot tell a sailor how often they occur at sea.",
+      "source": "https://arxiv.org/pdf/2509.10318",
+      "background": "#/mathematics/functions"
+    }
+  }
+}
