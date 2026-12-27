@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-27",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -971,6 +971,44 @@
         "reason": "Read the complete September 21 author manuscript, including experimental Figure 2, competing reaction pathways, interface calculations, interpretation and computational methods, plus the linked computational supplement. The ChemRxiv v3 landing page explicitly links the November 19 JACS version of record; its full text was blocked by a publisher access challenge. The explanation therefore identifies the author version actually read. Teaches solvent participation and selectivity versus yield, keeps the atomistic mechanism a simulation-based interpretation, and does not claim universal yield, safety or environmental benefits."
       },
       "added": "2026-11-19"
+    },
+    {
+      "id": "dye-brightness-2026",
+      "title": "A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores",
+      "headline": "Why one version of a fluorescent dye was 94 times as bright as another",
+      "authors": "Xinqi Zhou and colleagues",
+      "venue": "Nature Chemistry",
+      "year": 2026,
+      "date": "2026-12-22",
+      "doi": "10.1038/s41557-026-02289-1",
+      "topic": "fluorescence",
+      "chapter": "analysis",
+      "summary": "Two versions of a near-infrared dye had similarly rigid rings. Changing where the oxygen-containing groups sat made one version 94 times as bright as the other. It absorbed light more strongly and turned a larger share of the absorbed photons into light. Two shorter-wavelength dyes grew dimmer when the team tried the same design on them.",
+      "evidence": {
+        "question": "Does a dye glow more brightly because its bonds twist less, or does the position of its electron-donating groups matter too?",
+        "method": "The team compared seven dyes with modified versions in water. They also made a pair with similar restrictions on bond rotation but different positions for the oxygen-containing groups. They measured absorption, fluorescence efficiency and how long the excited state lasted.",
+        "limitations": "The 94-fold ratio compares two modified versions. The brighter one was about 3.7 times as bright as the original phosphinate ester dye."
+      },
+      "explainer": {
+        "finding": "For every 100 photons absorbed, the brighter version emitted about 37 photons. The dimmer version emitted only one or two. The brighter dye also captured more incoming light.",
+        "method": "The researchers used short laser pulses to track molecular vibrations. Together with calculations, the results suggest that the brighter dye lost less energy to vibrations.",
+        "meaning": "Imagine two fluorescent labels under a lamp. One can glow more strongly both by catching more light and by giving more of it back. Those two gains multiply.",
+        "limits": "The result depends on the rest of the molecule. Making the ring rigid alone gave no guarantee of a brighter dye.",
+        "source": "https://www.nature.com/articles/s41557-026-02289-1",
+        "background": "#/chemistry/analysis"
+      },
+      "url": "https://doi.org/10.1038/s41557-026-02289-1",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "verified": "2026-12-27",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-27",
+        "sourceRead": "https://www.nature.com/articles/s41557-026-02289-1",
+        "decision": "include",
+        "reason": "Read the publisher’s article passages on the seven paired comparisons, the positional control in Fig. 3, spectroscopy and the shorter-wavelength counterexamples. The control separates rigidity from placement. The 94-fold comparison is between two modified dyes, not the gain over the parent dye."
+      },
+      "added": "2026-12-27"
     }
   ]
 }

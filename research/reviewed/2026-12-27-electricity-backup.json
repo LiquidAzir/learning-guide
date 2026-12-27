@@ -1,0 +1,39 @@
+{
+  "subject": "economics",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-27",
+    "sourceRead": "https://jonathantelliott.com/files/electricity_investment.pdf",
+    "decision": "include",
+    "reason": "Read Elliott’s January 2026 manuscript on market rules, data, estimation and policy simulations, including sections 2 and 5. Checked the December journal abstract and date. The distinction between availability and production explains the modeled trade-off. The exercise estimates unmet demand, not a count of observed outages."
+  },
+  "item": {
+    "id": "electricity-backup-2026",
+    "title": "Investment, Emissions, and Reliability in Electricity Markets",
+    "headline": "Why pay a power plant to sit idle?",
+    "authors": "Jonathan T. Elliott",
+    "venue": "American Economic Review",
+    "year": 2026,
+    "date": "2026-12-01",
+    "doi": "10.1257/aer.20240168",
+    "topic": "electricity-markets",
+    "chapter": "market-failure",
+    "summary": "A generator can be valuable even if it runs only a few hours a year. In a simulation of Western Australia’s electricity market, firms paid to keep plants available also faced a tax on carbon emissions. Compared with a market without either policy, the grid produced fewer emissions and left less demand unmet. The outcome depended on the ceiling on wholesale prices.",
+    "evidence": {
+      "question": "Can a grid keep enough backup power while burning less fossil fuel?",
+      "method": "Elliott used Western Australian market data from 2006 to 2022, including half-hourly prices, generation and outages. He modeled which plants firms would build, run or retire and simulated carbon taxes and capacity payments separately and together.",
+      "limitations": "These are simulations of one market. The model measures shortfalls in megawatt-hours, so it cannot tell a household how many outages to expect."
+    },
+    "explainer": {
+      "finding": "At a low wholesale price cap, a carbon tax alone hastened coal plant closures and increased shortfalls. Paying for capacity alone kept more plants available but raised emissions. Pairing the two could reduce both problems.",
+      "method": "The model tracked two decisions on different timescales. Is a plant worth keeping open for another year? If it stays open, is it worth running this half-hour?",
+      "meaning": "Think of a gas turbine on a still evening just after sunset. A capacity payment helps cover the cost of keeping it ready. A carbon tax makes it expensive to run when cleaner power is available.",
+      "limits": "With a higher wholesale price cap, firms built more gas capacity and the carbon tax alone left shortfalls roughly unchanged. The simulation also assumes firms know the policy in advance.",
+      "source": "https://jonathantelliott.com/files/electricity_investment.pdf",
+      "background": "#/economics/market-failure"
+    },
+    "url": "https://doi.org/10.1257/aer.20240168",
+    "sourceType": "Journal publication",
+    "status": "reported"
+  }
+}
