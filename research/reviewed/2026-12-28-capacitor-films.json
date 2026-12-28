@@ -1,0 +1,39 @@
+{
+  "subject": "engineering",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-28",
+    "sourceRead": "https://doi.org/10.6084/m9.figshare.35012884",
+    "decision": "include",
+    "reason": "Checked the published article summary and extended figure captions against the authors’ original data for Fig. 6a and Extended Data Fig. 6b–c. Integrating the discharge curves back to zero field reproduced the reported energy densities within 0.2 joules per cubic centimeter. Comparing films at their respective fields illustrates why energy density and efficiency need separate labels."
+  },
+  "item": {
+    "id": "capacitor-films-2026",
+    "title": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
+    "headline": "A capacitor film can give back more energy and still waste a bigger share",
+    "authors": "Chengzhuan Gong and colleagues",
+    "venue": "Nature Energy",
+    "year": 2026,
+    "date": "2026-12-02",
+    "doi": "10.1038/s41560-026-02165-9",
+    "topic": "energy-storage",
+    "chapter": "circuits",
+    "summary": "One thin film returned 181.3 joules per cubic centimeter at 91.2% efficiency. Another returned more energy, 195.3 joules per cubic centimeter, at a stronger electric field and 87.1% efficiency. Those figures describe the insulating material inside a lab capacitor. A complete device also needs electrodes, connections and packaging.",
+    "evidence": {
+      "question": "Can a capacitor’s insulating layer withstand a strong electric field and still give back most of the energy put into it?",
+      "method": "Researchers varied the composition and crystal orientation of layered films. At 10,000 cycles per second they tracked polarization as the electric field rose and fell. The two results shown here come from different films at peak fields of 4.79 and 5.33 million volts per centimeter, respectively.",
+      "limitations": "These points compare different operating fields. They cannot establish which film would perform better at the same voltage and thickness or how long a device would last at its peak field."
+    },
+    "explainer": {
+      "finding": "The film that delivered more energy per unit volume also lost a larger fraction of the energy it took to charge.",
+      "method": "An electric field shifts positive and negative charges slightly apart inside the film. That shift is called polarization. The team traced how it changed during charging and discharging. The area between the curves reveals how much energy the material loses.",
+      "meaning": "Imagine designing a camera flash. More energy in a small space helps make the flash compact. If you fire it repeatedly, the energy lost on each cycle can also become a heating problem.",
+      "limits": "The researchers tested films under controlled conditions. A flash designer would still need to measure heating, lifetime and energy delivery in a complete circuit.",
+      "source": "https://www.nature.com/articles/s41560-026-02165-9",
+      "background": "#/engineering/circuits"
+    },
+    "url": "https://doi.org/10.1038/s41560-026-02165-9",
+    "sourceType": "Journal publication",
+    "status": "reported"
+  }
+}

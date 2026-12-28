@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-28",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1193,6 +1193,44 @@
         "reason": "Read the final six-page primary paper, including numerical waveform selection, least-squares and Bayesian fits, uncertainty treatment, free-frequency tests, rational filtering, figures and discussion. Main example CCE:0004 supports the distinction between a useful waveform component and a reliable horizon measurement. Supplementary simulations were not independently reviewed; no claim of a new detector observation or code reproduction."
       },
       "added": "2026-12-09"
+    },
+    {
+      "id": "quantum-state-transfer-2026",
+      "title": "Robustness-Run-Time Trade-Off for Quantum State Transfer",
+      "headline": "Can a quantum state skip the qubits in the middle?",
+      "authors": "Twesh Upadhyaya, Yifan Hong, T. C. Mooney and Alexey V. Gorshkov",
+      "venue": "Physical Review Letters",
+      "year": 2026,
+      "date": "2026-12-24",
+      "doi": "10.1103/15lg-dl56",
+      "topic": "quantum-information",
+      "chapter": "quantum-meaning",
+      "summary": "Imagine moving an unknown quantum state from one end of a chain to the other without resetting a stretch of qubits in the middle. Physicists showed how to do it in a model where distant qubits interact directly. Groups of carefully prepared qubits at each end work together, leaving the middle untouched. The result is a mathematical proposal that still needs a hardware test.",
+      "evidence": {
+        "question": "How does the fastest possible transfer depend on which helper qubits must start in a known state?",
+        "method": "The authors related the range of starting states a protocol accepts to how far a change at one end can influence the other. They used limits on that spread to bound transfer times in a chain where interactions weaken with distance according to a power law.",
+        "limitations": "The bounds concern exact transfer under ideal quantum evolution. Tolerance of unknown initial states gives no guarantee against errors that occur while the protocol runs."
+      },
+      "explainer": {
+        "finding": "For some interaction strengths, requiring the transfer to work for more possible starting states gives a stricter lower limit on how long it must take.",
+        "method": "The authors worked out a way to spread the input across an entangled group at one end. Many weak interactions link that group to a prepared group at the far end. A final sequence concentrates the state on the target qubit.",
+        "meaning": "If ten qubits at each end can interact across the gap, that gives 100 pairs linking the two groups. Those weak links can act together even when the middle qubits are unavailable.",
+        "limits": "The method relies on controlled long-range interactions. A chain where each qubit can reach only its immediate neighbors cannot use this shortcut.",
+        "source": "https://arxiv.org/pdf/2602.22312",
+        "background": "#/physics/quantum-meaning"
+      },
+      "url": "https://doi.org/10.1103/15lg-dl56",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "verified": "2026-12-28",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-28",
+        "sourceRead": "https://arxiv.org/pdf/2602.22312",
+        "decision": "include",
+        "reason": "Read the authors’ manuscript, including the definition of robustness, the timing bounds for chains, the construction in Fig. 3 and the outlook. Checked journal metadata and abstract against Crossref. The example separates uncertain starting states from errors during the transfer. The bounds do not fix the optimal time in every regime."
+      },
+      "added": "2026-12-28"
     }
   ]
 }
