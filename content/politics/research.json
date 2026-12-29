@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-29",
   "note": "Curated primary sources checked on 2026-09-07. Publication dates retain their available precision. Source checks do not establish independent replication. See RESEARCH_POLICY.md for selection rules.",
   "items": [
     {
@@ -637,6 +637,44 @@
         "reason": "Read primary data, model evaluation, explanations, within-precinct design and causal caveats. Institutional-access research; no campaign messaging or partisan recommendations."
       },
       "added": "2026-12-19"
+    },
+    {
+      "id": "civic-education-tradeoffs-2026",
+      "title": "Promoting Democracy Online: Evidence from a 33-Country Experiment",
+      "headline": "Does a civics lesson change what people say they would choose?",
+      "authors": "Anja Neundorf, Aykut Öztürk, Steven E. Finkel and Ericka Rascón Ramírez",
+      "venue": "American Political Science Review",
+      "year": 2026,
+      "date": "2026-12-14",
+      "doi": "10.1017/s0003055426102123",
+      "topic": "civic-education",
+      "chapter": "evidence",
+      "summary": "In a randomized experiment across 33 countries, people who watched short videos making a case for democracy increased their ratings of its importance slightly more than viewers of a space video. The effect was smaller when people weighed democratic safeguards against competing priorities in fictional elections. The study measured survey answers, leaving real voting behavior an open question.",
+      "evidence": {
+        "question": "Does a brief lesson have the same effect when people rate a principle and when they have to make a trade-off?",
+        "method": "Researchers recruited volunteers through Facebook and Instagram in 2023. They randomly assigned videos about checks and balances, rights, economic benefits or space exploration. More than 40,000 people answered the main survey questions. The researchers pooled the three civics groups and compared them with the group that watched the space video.",
+        "limitations": "Volunteers may differ from the wider public. Some left the survey, and allowing for selective dropout made some estimates less certain. Only the study in Turkey followed up over subsequent weeks."
+      },
+      "explainer": {
+        "finding": "On a 0–10 scale, the importance rating rose by 0.27 points more in the civics groups than in the comparison group. The difference on a separate 0–10 score for hypothetical choices was 0.09 points. Both estimates were statistically significant.",
+        "method": "Respondents rated the importance of living in a democracy before and after the three-minute videos. They also considered three fictional candidate pairs. The researchers accounted for differences in how widely responses varied within each country.",
+        "meaning": "Suppose the candidate whose policies you prefer also wants fewer checks on executive power. A question about that choice asks how much weight you give a safeguard when keeping it costs you something.",
+        "limits": "The videos might have changed people’s views or simply reminded them of beliefs they already held. The survey scores cannot tell us how many votes would change.",
+        "source": "https://www.cambridge.org/core/journals/american-political-science-review/article/promoting-democracy-online-evidence-from-a-33country-experiment/CA39BA43C8907598D428225FF15DA026",
+        "background": "#/politics/evidence"
+      },
+      "url": "https://doi.org/10.1017/s0003055426102123",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "verified": "2026-12-29",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-29",
+        "sourceRead": "https://www.cambridge.org/core/journals/american-political-science-review/article/promoting-democracy-online-evidence-from-a-33country-experiment/CA39BA43C8907598D428225FF15DA026",
+        "decision": "include",
+        "reason": "Read the primary recruitment and randomization methods, measures, pooled estimates in Table 1, attrition analysis, follow-up and stated limitations. The entry teaches how two survey measures of the same principle can yield different effect sizes. It covers no parties or campaigns."
+      },
+      "added": "2026-12-29"
     }
   ]
 }

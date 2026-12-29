@@ -1,0 +1,39 @@
+{
+  "subject": "linguistics",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-29",
+    "sourceRead": "https://www.cambridge.org/core/journals/journal-of-child-language/article/green-house-or-greenhouse-direct-comparison-of-phrasal-stress-patterns-facilitates-their-comprehension-by-older-children/0BE93A321251A970E430DBB06EC4DBA1",
+    "decision": "include",
+    "reason": "Read both experiments, including participant histories, exclusions, recordings, choice tasks, discrimination results and discussion of context. The reversed task shows how a test can hide a language skill. Cambridge lists 28 December 2026 as the online date ahead of the January 2027 issue."
+  },
+  "item": {
+    "id": "greenhouse-stress-2026",
+    "title": "Green house or greenhouse? Direct comparison of phrasal stress patterns facilitates their comprehension by older children",
+    "headline": "Can you hear the difference between a greenhouse and a green house?",
+    "authors": "Rebekah Stanhope and colleagues",
+    "venue": "Journal of Child Language",
+    "year": 2026,
+    "date": "2026-12-28",
+    "doi": "10.1017/s0305000926100890",
+    "topic": "speech-rhythm",
+    "chapter": "sounds",
+    "summary": "Children around age ten could match a picture to the right pronunciation when they heard two versions side by side. Give them one recording and two pictures instead, and their choices showed no clear effect of emphasis. The researchers tested different groups of children, so they couldn’t tell how any one child would do on both tasks.",
+    "evidence": {
+      "question": "When children miss a clue in spoken English, can they hear it but struggle to use it?",
+      "method": "In a science museum lab, 61 children chose between pictures and another 69 chose between recordings. All were monolingual English speakers in groups centered on ages eight, ten and twelve. The researchers used 12 items recorded by one English speaker.",
+      "limitations": "The samples were predominantly white. The tasks offered little conversational context, and the age groups give no precise cutoff for when a child acquires the skill."
+    },
+    "explainer": {
+      "finding": "Even the youngest group averaged 80% correct when asked whether two recordings sounded the same or different. They still struggled to pick the pronunciation that matched a picture.",
+      "method": "In the second experiment, children first matched a picture to one of two spoken sentences. Later they judged whether pairs of sentences sounded alike, without having to choose a meaning.",
+      "meaning": "Say “GREENhouse” for a place to grow tomatoes and “green HOUSE” for a home painted green. Hearing both versions gives you a comparison. Hearing just one leaves you to supply the alternative yourself.",
+      "limits": "In conversation, a mention of tomato plants or a paint job could settle the meaning before the speaker even gets to “green.” Stress also shifts with context.",
+      "source": "https://www.cambridge.org/core/journals/journal-of-child-language/article/green-house-or-greenhouse-direct-comparison-of-phrasal-stress-patterns-facilitates-their-comprehension-by-older-children/0BE93A321251A970E430DBB06EC4DBA1",
+      "background": "#/linguistics/sounds"
+    },
+    "url": "https://doi.org/10.1017/s0305000926100890",
+    "sourceType": "Journal publication",
+    "status": "reported"
+  }
+}
