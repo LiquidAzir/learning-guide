@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-30",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1437,6 +1437,44 @@
         "reason": "Read primary methods, excavation results, dating context, fire evidence and conclusions. Distinguishes recovered traces from inferred technique; a short Project Gallery report, not an experimental efficiency test."
       },
       "added": "2026-12-24"
+    },
+    {
+      "id": "rogaland-houses-2026",
+      "title": "Farms, fields and inequality: house size, land use and landesque capital in prehistoric Rogaland, south-western Norway",
+      "headline": "The gap between small and large homes in Rogaland widened by the Viking Age",
+      "authors": "Jutta Lechterbeck, Barbro Irene Dahl, Hilde Skjerping Dahl",
+      "venue": "Antiquity",
+      "year": 2026,
+      "date": "2026-12-29",
+      "doi": "10.15184/aqy.2026.10512",
+      "topic": "archaeology",
+      "chapter": "europe-early-medieval",
+      "summary": "A row of holes left by wooden posts can trace the outline of a longhouse centuries after its walls disappear. In Rogaland, southwestern Norway, archaeologists used those outlines to track how unevenly floor space was distributed among homes. The gap changed little for many centuries, widened in the Roman Iron Age and reached its highest measured level in the Viking period. Did some families gain lasting advantages from working better land? A bigger house could also mean more generations under one roof or more cattle indoors.",
+      "evidence": {
+        "question": "When did differences in house size widen, and how did that timing compare with evidence of sustained investment in farmland?",
+        "method": "At Forsandmoen, 87 house plans were complete enough to measure floor area. Researchers combined evidence there with finds from 38 other sites in Rogaland, excluded tiny buildings unlikely to be homes and calculated how unevenly floor space was distributed in each period. They compared that history with 198 radiocarbon dates from soils at 37 sites.",
+        "limitations": "The houses and soils come from partly overlapping samples. The comparison cannot establish who controlled particular fields, how many people occupied a house or how wealth was divided among them."
+      },
+      "explainer": {
+        "finding": "The Gini coefficient for floor area rose from 0.231 in the pre-Roman Iron Age to 0.286 in the Roman Iron Age and 0.365 in the Viking period. The 95% confidence intervals for each successive pair of these estimates did not overlap.",
+        "method": "Imagine every house has the same floor area. The Gini score is zero. Give a few houses much more space than their neighbors and the score rises. Doubling every house in size would leave the score unchanged.",
+        "meaning": "A family that spends years improving a field can leave the next generation more productive soil. If only some households keep access to those fields, the benefits of past work could widen differences between neighbors.",
+        "limits": "Neighbors might also have improved land together. Floor plans and soil layers alone cannot settle whether a few families kept the benefits or the community shared them.",
+        "source": "https://www.cambridge.org/core/journals/antiquity/article/farms-fields-and-inequality-house-size-land-use-and-landesque-capital-in-prehistoric-rogaland-southwestern-norway/713DB00728885CF190412E981B2E5931",
+        "background": "#/history/europe-early-medieval"
+      },
+      "url": "https://doi.org/10.15184/aqy.2026.10512",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "verified": "2026-12-30",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-30",
+        "sourceRead": "https://www.cambridge.org/core/journals/antiquity/article/farms-fields-and-inequality-house-size-land-use-and-landesque-capital-in-prehistoric-rogaland-southwestern-norway/713DB00728885CF190412E981B2E5931",
+        "decision": "include",
+        "reason": "The regional comparison links dated floor plans to a testable question about the accumulation of work in farmland. The authors report uncertainty around the house-size estimates and discuss household composition and livestock as alternative explanations."
+      },
+      "added": "2026-12-30"
     }
   ]
 }

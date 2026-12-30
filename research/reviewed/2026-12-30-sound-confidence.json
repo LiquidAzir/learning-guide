@@ -1,0 +1,39 @@
+{
+  "subject": "psychology",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-30",
+    "sourceRead": "https://www.nature.com/articles/s41562-026-02624-z",
+    "decision": "include",
+    "reason": "Experiments 5 and 6 make uncertainty measurable. The authors selected sounds using a model, then tested its predictions against both pointing accuracy and wagers. The comparison is behavioral and averaged over listeners."
+  },
+  "item": {
+    "id": "sound-confidence-2026",
+    "title": "Task-optimized models of sensory uncertainty reproduce human confidence judgements",
+    "headline": "Listeners bet more on sounds a model found easier to locate",
+    "authors": "Lakshmi Narasimhan Govindarajan, Sagarika Alavilli, Josh H. McDermott",
+    "venue": "Nature Human Behaviour",
+    "year": 2026,
+    "date": "2026-12-21",
+    "doi": "10.1038/s41562-026-02624-z",
+    "topic": "auditory-perception",
+    "chapter": "perception-attention",
+    "summary": "A stapler clicks. A siren wails. Which direction did each sound come from, and how much would you bet on your answer? A model put the stapler among sounds it could pinpoint and the siren among those it found harder to place. On average, 15 listeners located sounds in the first group more accurately and put more money on their guesses. The bets give us a way to compare confidence across sounds, though they leave open how the brain makes that judgment.",
+    "evidence": {
+      "question": "Can a model trained to locate sounds anticipate how sure people will feel about their answers?",
+      "method": "A neural network estimated the probability of different directions from simulated input to two ears. From 160 sounds held out of training, researchers chose ten near each end of its uncertainty range. Fifteen adults with self-reported normal hearing judged the horizontal direction of sounds from loudspeakers and bet one to five cents per answer. A second experiment tested 27 listeners on 20 sounds spread across the range.",
+      "limitations": "The researchers selected the sounds using the model itself. The experiments tested single sound sources under controlled conditions. Wagers can also reflect willingness to take risks."
+    },
+    "explainer": {
+      "finding": "In the second test, the average human bet and the model’s simulated bet rose and fell together across the 20 sounds. Their correlation was 0.80.",
+      "method": "The researchers measured how wide an arc the model needed to cover half the probability it assigned to possible directions. A narrow arc meant it could pin down the source more precisely.",
+      "meaning": "You might point to the same speaker twice but bet five cents the first time and one cent the next. Recording the bet captures a difference that the two identical answers would hide.",
+      "limits": "The correlation describes averages across sounds. It tells us little about any one listener’s next bet or how people pick out a sound in a noisy crowd.",
+      "source": "https://www.nature.com/articles/s41562-026-02624-z",
+      "background": "#/psychology/perception-attention"
+    },
+    "url": "https://doi.org/10.1038/s41562-026-02624-z",
+    "sourceType": "Journal publication",
+    "status": "reported"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-30",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1341,6 +1341,44 @@
         "reason": "Read the November 18, 2026 author manuscript: problem assumptions, both constraint interpretations, three-agent counterexample, shift-constraint nontermination argument, discrete-wait guarantee and numerical limitations. Crossref confirms the matching title, authors and December 11 journal date; journal full text was inaccessible. Reports the authors' theoretical analysis, not independently reproduced code or a complete independent proof audit. Teaches why an algorithm's guarantees depend on its model of time."
       },
       "added": "2026-12-17"
+    },
+    {
+      "id": "shared-learning-2026",
+      "title": "Empirical Bayesian Multi-Bandit Learning",
+      "headline": "Sharing clues across tasks helped algorithms learn from scarce feedback",
+      "authors": "Xia Jiang, Rong J. B. Zhu",
+      "venue": "Journal of Artificial Intelligence Research",
+      "year": 2026,
+      "date": "2026-10-22",
+      "doi": "10.1613/jair.1.20966",
+      "topic": "reinforcement-learning",
+      "chapter": "reinforcement",
+      "summary": "How do you recommend a film to someone who rarely rates movies? One approach is to learn a starting guess from other viewers, then adjust it as this viewer responds. Researchers tested that idea in simulations where an algorithm learned only the payoff of the option it chose. Even when one task came up a tenth as often as each of the others, two algorithms that learned how the tasks were related missed out on less reward than four alternatives. The study leaves open how well that advantage would hold up with real viewers.",
+      "evidence": {
+        "question": "Can a learner make better choices on an infrequent task by estimating what it shares with more frequent ones?",
+        "method": "Across 100 random seeds, the authors simulated ten related tasks with five options each, varying how often each task appeared. Their algorithms, ebmTS and ebmUCB, estimated a shared average and how the effects of different features varied together across tasks for each option. They compared cumulative regret against three independent learners (LinTS, LinUCB and OLSBandit) and another that shared information (RMBandit).",
+        "limitations": "The main simulation generated related tasks using a linear model with normally distributed parameters. Separate tests used data including MovieLens ratings to construct simulated tasks. Neither design measures satisfaction in a live service."
+      },
+      "explainer": {
+        "finding": "Both algorithms gave up less expected reward over time, including on the task with few observations. That task was easy to overlook in the overall score because the other nine accounted for most choices.",
+        "method": "In a simulation the researchers know the average payoff of every option. If the best one averages eight points and the chosen one averages six, the choice costs two points of expected reward. Adding up those gaps gives cumulative regret.",
+        "meaning": "Suppose most viewers like short comedies. That pattern gives the system a reason to try one. If tastes vary widely, it should give a particular viewer’s preference for long dramas more weight as evidence comes in.",
+        "limits": "The advantage depends on what carries over between tasks. The experiments leave open what happens when tastes change or a new viewer has little in common with earlier ones.",
+        "source": "https://arxiv.org/pdf/2510.26284",
+        "background": "#/ai/reinforcement"
+      },
+      "url": "https://doi.org/10.1613/jair.1.20966",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "verified": "2026-12-30",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2026-12-30",
+        "sourceRead": "https://arxiv.org/pdf/2510.26284",
+        "decision": "include",
+        "reason": "Sections 7 and 8 of the authors’ October 19 version (v4) show what sharing information buys when one task receives few observations. The journal DOI and date identify the publication. The numerical comparisons here come from the authors’ manuscript and concern simulations."
+      },
+      "added": "2026-12-30"
     }
   ]
 }
