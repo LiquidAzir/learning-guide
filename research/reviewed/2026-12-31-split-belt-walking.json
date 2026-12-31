@@ -1,0 +1,39 @@
+{
+  "subject": "biology",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2026-12-31",
+    "sourceRead": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003708",
+    "decision": "include",
+    "reason": "This randomized split-belt experiment distinguishes the metabolic cost observed in walkers from the risk of falling estimated in a simulation. The held-out prediction test, missing measurements and absence of falls put useful bounds on the interpretation."
+  },
+  "item": {
+    "id": "split-belt-walking-2026",
+    "title": "Safety prioritization shapes locomotor adaptation and performance",
+    "headline": "The wider the gap in treadmill belt speeds, the more energy walkers used",
+    "authors": "Inseung Kang, Kanishka Mitra, Nidhi Seethapathi",
+    "venue": "PLOS Biology",
+    "year": 2026,
+    "date": "2026-12-14",
+    "doi": "10.1371/journal.pbio.3003708",
+    "topic": "motor-learning",
+    "chapter": "body",
+    "summary": "Imagine walking on two moving sidewalks, one under each foot. A computer model predicted that a bigger speed difference would let walkers save energy by taking uneven steps. On a treadmill with two belts, people used more energy as the gap widened. By 45 minutes their steps were nearly equal in length. A model that took instability into account did a better job predicting energy use, especially at the widest gap. Nobody fell, so the evidence for a safety trade-off comes from simulation.",
+    "evidence": {
+      "question": "When each foot moves at a different speed, can energy savings alone explain how people adjust their stride?",
+      "method": "After six minutes with the belts moving together, 27 healthy young adults were randomly assigned to a speed difference of 0.4, 0.7 or 1.0 meters per second for 45 minutes. Average belt speed stayed at 1 meter per second. Breathing measurements provided energy estimates for 26 people and motion tracking provided step lengths for 23. The team compared models by leaving out one walker at a time and predicting that person’s energy use.",
+      "limitations": "Each walker experienced one speed difference. The simulation omitted some ways people recover their balance, such as moving the upper body. The study did not directly measure how safe the walkers felt."
+    },
+    "explainer": {
+      "finding": "All three groups got more efficient with practice. At the largest speed difference, energy use kept falling for about 27 minutes, compared with nine minutes at the smallest difference. Even after practice, the larger gap still cost more energy.",
+      "method": "The team simulated walkers who adjusted their steps at different rates. They counted how often each simulated walker fell over repeated trials, then tested whether giving instability a cost improved predictions for real walkers.",
+      "meaning": "With one belt moving three times as fast as the other, a longer step on one side could let the belt do more work. A walker who changes stride cautiously may miss some of that saving while learning to stay upright.",
+      "limits": "The model’s biggest improvement came at the largest speed difference. Whether a similar trade-off matters on a rough trail or for someone recovering from an injury remains open.",
+      "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003708",
+      "background": "#/biology/body"
+    },
+    "url": "https://doi.org/10.1371/journal.pbio.3003708",
+    "sourceType": "Journal publication",
+    "status": "reported"
+  }
+}
