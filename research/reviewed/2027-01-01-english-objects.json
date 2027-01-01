@@ -1,0 +1,39 @@
+{
+  "subject": "linguistics",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2027-01-01",
+    "sourceRead": "https://www.glossa-journal.org/article/id/29199/",
+    "decision": "include",
+    "reason": "I read the three experiments, their control items, exclusions and regression results. The contrast between a person and a natural force, followed by a test of intentional action, makes a subtle interaction in English sentence ratings accessible. The wording confound in Experiment 3 limits the interpretation."
+  },
+  "item": {
+    "id": "english-objects-2026",
+    "title": "The acceptability of object omission in English: Animacy and intentionality restrictions",
+    "headline": "Leaving out the object sounded better when someone acted on purpose",
+    "authors": "Raffaella Folli, Juliana Gerard, Heidi Harley, Balthazar Lauzon, Morgan Macleod",
+    "venue": "Glossa: a journal of general linguistics",
+    "year": 2026,
+    "date": "2026-12-30",
+    "doi": "10.16995/glossa.29199",
+    "topic": "syntax",
+    "chapter": "sentences",
+    "summary": "Picture a child pushing two toy boats across a pond. “She’s pushing gently” leaves out the boats. Now let the wind move them. Does “It’s pushing gently” sound as natural? In three online experiments, English speakers rated sentences with missing objects more favorably when a living actor was involved and when a person acted deliberately. These ratings capture how the examples struck readers. They leave open how often people would say them in conversation.",
+    "evidence": {
+      "question": "Does leaving out a previously mentioned object change how natural an English sentence sounds depending on who or what acts, and whether they control the action?",
+      "method": "Three online studies analyzed ratings from 80, 180 and 180 UK adults who reported English as their first language. They read sentence pairs and rated acceptability from 1 to 7. Separate groups saw versions with or without the object. The first two studies varied whether the subject was animate. The third compared deliberate and accidental actions by people.",
+      "limitations": "Ratings varied by verb. In the third study, the deliberate and accidental versions used different adverbs, and 47 of 229 recruits failed the control questions. The study sampled a specific group of English speakers and used written examples."
+    },
+    "explainer": {
+      "finding": "In the first two tests the gap in ratings between living and nonliving subjects grew when the object disappeared. In the third, sentences describing an accidental action with the object left out got the lowest ratings.",
+      "method": "The first sentence established what was being pushed, pulled or otherwise acted on. By comparing versions of the second sentence with and without a word like “them,” the researchers could test how much leaving it out mattered in each situation.",
+      "meaning": "In both versions you know the boats are being pushed. Yet knowing what the missing word refers to may still leave one sentence sounding awkward. The role of the person or force doing the pushing matters too.",
+      "limits": "The tests leave several explanations in play. For example, some verbs may sound more natural on their own because people often use them to describe familiar activities.",
+      "source": "https://www.glossa-journal.org/article/id/29199/",
+      "background": "#/linguistics/sentences"
+    },
+    "url": "https://doi.org/10.16995/glossa.29199",
+    "sourceType": "Journal publication",
+    "status": "reported"
+  }
+}

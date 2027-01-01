@@ -1,0 +1,39 @@
+{
+  "subject": "economics",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2027-01-01",
+    "sourceRead": "https://pages.stern.nyu.edu/~mjd19/papers/Physician_Info_DicksteinJeonMorales.pdf",
+    "decision": "include",
+    "reason": "The published AER abstract and the authors’ manuscript agree on the main finding. Sections I and VI of the manuscript distinguish observed choices, estimated copayments and assumptions about the information available to prescribers. The study illustrates why apparent indifference to price can reflect incomplete information."
+  },
+  "item": {
+    "id": "prescription-prices-2026",
+    "title": "Patient Costs and Physicians’ Information",
+    "headline": "Hidden copayments can make prescribers look less sensitive to price",
+    "authors": "Michael J. Dickstein, Jihye Jeon, Eduardo Morales",
+    "venue": "American Economic Review",
+    "year": 2026,
+    "date": "2026-12-01",
+    "doi": "10.1257/aer.20231717",
+    "topic": "information-economics",
+    "chapter": "market-failure",
+    "summary": "Suppose a doctor chooses a drug that costs you $50 a month when another costs $20. How much did the doctor care about the difference? It helps to know whether they could see your prices. In Oregon insurance claims, researchers found that assuming every prescriber knew every copayment made them look less responsive to costs than the evidence suggested. The team inferred what prescribers knew from their choices. The claims alone cannot reveal what anyone saw at a particular visit.",
+    "evidence": {
+      "question": "How can researchers distinguish a weak preference for saving patients money from a lack of information about what they will pay?",
+      "method": "The authors studied 10,956 non-refill claims for three drugs in one class of type 2 diabetes treatments among 3,729 privately insured Oregon patients from 2011 to 2016. They estimated missing copayments from filled prescriptions, then tested which combinations of price knowledge and sensitivity could explain observed choices.",
+      "limitations": "Some prices for alternatives had to be predicted. The analysis assumes that prescribers form accurate expectations on average given their information. It covers one drug class, one state and a particular insurance market."
+    },
+    "explainer": {
+      "finding": "The prescribing patterns were hard to reconcile with every provider knowing each patient’s exact prices at every visit. The data were compatible with providers using rougher estimates, such as last year’s average copayment by drug and plan type.",
+      "method": "The team asked how strongly prescribers would have to react to the prices they expected to see for the model to fit their choices. Allowing uncertainty about those expectations gave a range of possible responses.",
+      "meaning": "Two patients can face opposite price differences for the same pair of drugs. A doctor using average prices could make the same choice for both, even while trying to keep each patient’s bill low.",
+      "limits": "The study cannot tell us whether a particular prescription was appropriate. The researchers simulated the effect of showing prices during a visit, so the actual impact of such a display remains uncertain.",
+      "source": "https://pages.stern.nyu.edu/~mjd19/papers/Physician_Info_DicksteinJeonMorales.pdf",
+      "background": "#/economics/market-failure"
+    },
+    "url": "https://doi.org/10.1257/aer.20231717",
+    "sourceType": "Journal publication",
+    "status": "reported"
+  }
+}

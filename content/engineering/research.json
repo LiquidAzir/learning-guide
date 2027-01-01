@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "note": "Curated primary sources checked on 2026-09-07. Publication dates retain their available precision. Source checks do not establish independent replication. See RESEARCH_POLICY.md for selection rules.",
   "items": [
     {
@@ -454,6 +454,44 @@
         "reason": "Checked the published article summary and extended figure captions against the authors’ original data for Fig. 6a and Extended Data Fig. 6b–c. Integrating the discharge curves back to zero field reproduced the reported energy densities within 0.2 joules per cubic centimeter. Comparing films at their respective fields illustrates why energy density and efficiency need separate labels."
       },
       "added": "2026-12-28"
+    },
+    {
+      "id": "heat-pump-break-even-2026",
+      "title": "Exploring the distributional implications of targeted residential electrification in California",
+      "headline": "Heat pumps broke even more often in California homes that already had air conditioning",
+      "authors": "Cristina Crespo Montañés, Salma Elmallah, Duncan Callaway",
+      "venue": "Nature Energy",
+      "year": 2026,
+      "date": "2026-11-19",
+      "doi": "10.1038/s41560-026-02155-x",
+      "topic": "heat-pumps",
+      "chapter": "heat",
+      "summary": "Two neighbors get the same quote for a heat pump. One already has an air conditioner to replace. The other has only a furnace. A heat pump can do both jobs, so the alternative purchase looks different for each neighbor. In a simulation of 21,609 gas-heated California homes, switching space heating to a heat pump broke even for 53–72% of homes with air conditioning and fewer than 10% of those without it. Local rates and installation costs can change that calculation.",
+      "evidence": {
+        "question": "Which households could recover the extra cost of switching from gas heating to an electric heat pump through lower energy bills?",
+        "method": "Researchers matched 2019 Pacific Gas and Electric meter readings to local temperatures to estimate heating demand. They simulated electric heating using heat pump usage patterns by climate area, applied several rate plans from September 2023 and compared discounted bill savings with extra equipment costs at 2025 prices.",
+        "limitations": "The study modeled retrofits in one utility territory. The authors calibrated heat pump costs to typical California installations. Individual homes can require additional work, and equipment lifetimes and future rates can vary."
+      },
+      "explainer": {
+        "finding": "The share of homes that came out ahead depended strongly on whether they already had cooling. The figures here cover switching space heating alone. Replacing a gas stove and water heater as well changes the calculation.",
+        "method": "The team put future bill savings into today’s dollars. If those savings covered the extra cost of the new system over the alternative, the household broke even. They also checked how the answer changed with shorter or longer equipment lifetimes.",
+        "meaning": "Imagine a heat pump costs $3,000 more than a replacement furnace. If it also saves you from buying a $2,000 air conditioner, the gap your lower bills have to close shrinks to $1,000.",
+        "limits": "A home gaining air conditioning for the first time also gains summer comfort. A comparison of bills and equipment costs cannot tell us how much that benefit is worth to the people living there.",
+        "source": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41560-026-02155-x/MediaObjects/41560_2026_2155_MOESM1_ESM.pdf",
+        "background": "#/engineering/heat"
+      },
+      "url": "https://doi.org/10.1038/s41560-026-02155-x",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "verified": "2027-01-01",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2027-01-01",
+        "sourceRead": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41560-026-02155-x/MediaObjects/41560_2026_2155_MOESM1_ESM.pdf",
+        "decision": "include",
+        "reason": "The published abstract reports the sample and break-even ranges. I checked the primary supplement, especially Figures 4, 5, 11 and 12, Tables 2, 3 and 5 and Note 1, for the equipment, metering, rate and sensitivity assumptions. The main text was subscription-only. This comparison shows why the starting equipment matters when evaluating a retrofit."
+      },
+      "added": "2027-01-01"
     }
   ]
 }
