@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-02",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1231,6 +1231,44 @@
         "reason": "Read the authors’ manuscript, including the definition of robustness, the timing bounds for chains, the construction in Fig. 3 and the outlook. Checked journal metadata and abstract against Crossref. The example separates uncertain starting states from errors during the transfer. The bounds do not fix the optimal time in every regime."
       },
       "added": "2026-12-28"
+    },
+    {
+      "id": "dark-energy-halos-2026",
+      "title": "Cosmological Hydrodynamical Simulations of Clustering Dark Energy with Nefertiti",
+      "headline": "What if dark energy could gather around galaxy clusters?",
+      "authors": "Linda Blot, Théo Gayoux, Fabian Schmidt, Pier Stefano Corasaniti, Bastien de Ligondes",
+      "venue": "Physical Review Letters",
+      "year": 2026,
+      "date": "2026-12-30",
+      "doi": "10.1103/rgxz-pmrb",
+      "topic": "dark-energy",
+      "chapter": "cosmos",
+      "summary": "Dark energy is usually pictured as a smooth background. What would happen if it could bunch up where matter gathers? In a simulated universe where pressure disturbances traveled very slowly through dark energy, it piled up around massive concentrations of matter called halos. Across a broad range of distances from their centers, dark energy accounted for roughly a tenth of the excess density above the cosmic average. Whether the real universe behaves this way remains open.",
+      "evidence": {
+        "question": "How much could dark energy contribute to the density around massive halos if pressure did little to smooth out local concentrations?",
+        "method": "The Nefertiti simulations coupled a dark energy fluid to matter through gravity. The team compared models with the same background pressure parameter (w = −0.9) but different speeds for pressure waves. In the slow-wave model they measured density in concentric shells around the 24 most massive halos at the simulated present day, subtracted the cosmic means and averaged the profiles.",
+        "limitations": "The result depends on the assumed fluid model and a very low sound speed. The simulation grid can blur steep gradients, so the smallest structures need further checks at finer resolution."
+      },
+      "explainer": {
+        "finding": "Where matter collected, the simulated dark energy also grew denser. The effect became strong enough near the halo centers that calculations treating the changes as small could miss it.",
+        "method": "Imagine comparing a crowded stadium district with the average neighborhood. To ask how much of the extra crowd came by train, first subtract the usual number of train passengers. The researchers made that kind of subtraction separately for matter and dark energy.",
+        "meaning": "A cluster bends the light from galaxies behind it. That bending responds to the combined gravitational pull. If dark energy clusters too, it could contribute to a signal astronomers use to map matter.",
+        "limits": "The ten percent figure describes a simulated density excess. It gives neither the fraction of all dark energy trapped in halos nor a measured change in how much light bends.",
+        "source": "https://arxiv.org/pdf/2603.16248v2",
+        "background": "#/physics/cosmos"
+      },
+      "url": "https://doi.org/10.1103/rgxz-pmrb",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "verified": "2027-01-02",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2027-01-02",
+        "sourceRead": "https://arxiv.org/pdf/2603.16248v2",
+        "decision": "include",
+        "reason": "I checked the journal date and abstract against the December manuscript, including the comparison runs, Figure 4 and the discussion of grid resolution. Subtracting the cosmic mean before averaging teaches what a density excess measures and why a simulated lensing signal needs an observational test."
+      },
+      "added": "2027-01-02"
     }
   ]
 }

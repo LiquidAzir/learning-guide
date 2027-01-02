@@ -1,0 +1,39 @@
+{
+  "subject": "chemistry",
+  "review": {
+    "reviewer": "Codex",
+    "checked": "2027-01-02",
+    "sourceRead": "https://ndownloader.figshare.com/files/73203645",
+    "decision": "include",
+    "reason": "I read the authors’ ACS abstract and supporting information, including the time course, background subtraction, control experiments, replicate data and alloy caveat in Note 2. Direct access to the main ACS text was unavailable. The comparison shows how a catalyst can change form during a reaction and disappear from the final sample."
+  },
+  "item": {
+    "id": "transient-nickel-2027",
+    "title": "In Situ Ni(II) to Ni(0) Reduction Enables Catalytic H2 Generation from Fe(II)-Bearing Minerals",
+    "headline": "A nickel catalyst appeared during hydrogen production and vanished from the final sample",
+    "authors": "Ephraem Tan, Anatole Borisov, Yogesh Surendranath",
+    "venue": "Journal of the American Chemical Society",
+    "year": 2027,
+    "date": "2027-01-01",
+    "doi": "10.1021/jacs.6c20566",
+    "topic": "catalysis",
+    "chapter": "kinetics",
+    "summary": "If you wait until a reaction ends to look for its catalyst, you might miss it. When researchers added nickel ions to a reaction involving iron hydroxide, hydrogen production took time to get going. Starting with metallic nickel on carbon removed that delay. The evidence points to nickel ions gaining electrons and forming tiny metal particles that helped release hydrogen. In the open system those particles corroded again, leaving no detectable metallic nickel in the final product.",
+    "evidence": {
+      "question": "Do added nickel ions catalyze hydrogen production directly, or must they first turn into a different form of nickel?",
+      "method": "In laboratory tests at 90 °C, the team tracked hydrogen with a mass spectrometer and measured electrical potential as iron(II) oxidized. They stopped separate runs at different times with acid, measured the hydrogen released by metal corrosion and corrected for gas already in the apparatus. Controls included runs without nickel and tests with metallic nickel on carbon.",
+      "limitations": "The acid test estimates the amount of reactive metal indirectly. The evidence favors nickel as the main metal, but a measurement that distinguishes elements during the reaction would help settle whether iron was present in the particles too."
+    },
+    "explainer": {
+      "finding": "Hydrogen production rose and fell with the estimated amount of metallic nickel. The nickel salt supplied the starting material for the catalyst that formed inside the reaction vessel.",
+      "method": "The researchers used the delay as a clue. If making metal particles takes time, supplying them from the start should eliminate the wait. They then checked whether the metal was present while the reaction was running.",
+      "meaning": "A sample taken halfway through and one collected at the end can tell different stories. Here, the final sample alone would have hidden the strongest candidate for what sped up the reaction.",
+      "limits": "The team also saw evidence for a similar process with siderite, an iron carbonate mineral. How widely it applies across other minerals and at larger scales remains uncertain.",
+      "source": "https://ndownloader.figshare.com/files/73203645",
+      "background": "#/chemistry/kinetics"
+    },
+    "url": "https://doi.org/10.1021/jacs.6c20566",
+    "sourceType": "Journal publication",
+    "status": "reported"
+  }
+}

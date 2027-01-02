@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "note": "Source-check dates preserve the checks recorded when these entries were maintained; they are not new replication checks. Source format and claim status are separate. Reported means the cited source reports the result or event, not that independent groups have confirmed it. Preliminary, disputed, and retracted flag the cautions recorded in each summary. Consult the source for methods, publication history, and subsequent updates.",
   "items": [
     {
@@ -1201,6 +1201,44 @@
         "reason": "Read the authors’ manuscript, especially the model, Theorem 1.4 and the proof strategy. Checked the journal’s publication date, scope and approach against the publisher text and Crossref. The moving observer makes the difference between periodic and quasiperiodic motion visible. The result concerns selected small waves in an ideal fluid."
       },
       "added": "2026-12-26"
+    },
+    {
+      "id": "matrix-weights-2026",
+      "title": "The matrix A₂ conjecture fails",
+      "headline": "Two dimensions were enough to break a rule about the size of a signal",
+      "authors": "Komla Domelevo, Stefanie Petermichl, Sergei Treil, Alexander Volberg",
+      "venue": "Inventiones mathematicae",
+      "year": 2026,
+      "date": "2026-12-15",
+      "doi": "10.1007/s00222-026-01466-w",
+      "topic": "harmonic-analysis",
+      "chapter": "linear-algebra",
+      "summary": "Imagine measuring a signal with a dial that gives some moments more weight than others. Now give the signal two components and let the dial favor a different direction at each moment. Does the old rule for how much a mathematical filter can amplify the signal still work? For a filter called the Hilbert transform, four mathematicians proved it can fail even with just two components. Their examples pin down the worst case. An ordinary signal may stay well below it.",
+      "evidence": {
+        "question": "Can the size of the Hilbert transform in a matrix-weighted space be bounded by a constant times the weight’s A₂ characteristic, as it can for scalar weights?",
+        "method": "The authors built a family of real two-by-two matrix weights. On successively smaller intervals they alternated slight rotations of the principal directions with changes in the weights along those directions. They then adapted this construction to control the A₂ characteristic on all intervals while preserving a large output relative to the input.",
+        "limitations": "The result concerns the weighted L² norm, which measures size using squared lengths. The construction establishes worst-case growth for the Hilbert transform. Other ways of measuring size require separate arguments."
+      },
+      "explainer": {
+        "finding": "Call the number that measures how uneven the weighting is Q. The proposed bound grew like Q. The examples require growth like Q times the square root of Q, matching a previously known upper bound.",
+        "method": "A matrix can count a small change in one direction more heavily than a large change in another. By turning those directions a little at each scale, the researchers built up an effect that a single numerical weight cannot reproduce.",
+        "meaning": "When Q rises from 100 to 400, the linear formula grows fourfold. The new worst-case formula grows eightfold. As Q keeps rising, no fixed multiplier can make the slower formula cover every case.",
+        "limits": "The filter still has a finite bound for each weight with finite Q. What fails is the proposed rate at which one bound can grow to cover the whole family.",
+        "source": "https://link.springer.com/article/10.1007/s00222-026-01466-w",
+        "background": "#/mathematics/linear-algebra"
+      },
+      "url": "https://doi.org/10.1007/s00222-026-01466-w",
+      "sourceType": "Journal publication",
+      "status": "reported",
+      "verified": "2027-01-02",
+      "editorialReview": {
+        "reviewer": "Codex",
+        "checked": "2027-01-02",
+        "sourceRead": "https://link.springer.com/article/10.1007/s00222-026-01466-w",
+        "decision": "include",
+        "reason": "Theorem 1.1, the construction in section 2.4 and the discussion of the known upper bound make this a teachable counterexample. A family of two-dimensional weights settles the worst-case exponent while leaving the scalar result intact."
+      },
+      "added": "2027-01-02"
     }
   ]
 }
